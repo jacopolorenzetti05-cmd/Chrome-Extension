@@ -1,40 +1,11 @@
-Job Radar – 2026-11-28
+Job Radar – 2026-11-29
 
-NEW POSTINGS (8)
-[10] DAZN – (Junior) Partner Marketing Manager M/F/D | München, Germany, Germany - Munich | EUR 45,000–55,000 / year (est.) | German, English
-    https://careers.dazn.com/en/postings/111dc1f1-f379-4ed7-b3f6-886c5d5e717c
-[10] Nike (EMEA) – Nike, Inc. UK & Ireland Sales Internship | London, London, GB | GBP 2,000–3,500 / month (est.) | English
-    https://careers.nike.com/nike-inc-uk-ireland-sales-internship/job/R-98070
-[8] Bosch – Junior Sales Manager (w/m/div.) (befristet für 24 Monate) | Nürnberg, BY, DE | EUR 45,000–55,000 / year (est.) | German (likely)
-    https://jobs.smartrecruiters.com/BoschGroup/744000164047955-junior-sales-manager-w-m-div-befristet-fur-24-monate-
-[8] Kering – KERING Junior Data Analyst | Milano, Milano, Italy | 28K€ /year (posted) | English, Italian
-    https://careers.kering.com/careers/job/563705893191247
-[8] Nike (EMEA) – Nike, Inc. UK & Ireland Marketing Internship | London, London, GB | GBP 2,000–3,500 / month (est.) | English
-    https://careers.nike.com/nike-inc-uk-ireland-marketing-internship/job/R-98072
-[6] LGT – Assistant Relationship Management 50-70% (f/m/d) Berne |  | EUR 28,000–40,000 / year (est.) | English (likely)
-    https://www.lgt.com/global-en/career/jobs/assistant-relationship-management-50-70-f-m-d--389028
-[6] PUMA – Internship Sports Marketing Motorsport | Herzogenaurach, Germany | EUR 1,300–2,100 / month (est.) | English (likely)
-    https://about.puma.com/en/jobs/internship-sports-marketing-motorsport-r44657
-[6] PUMA – Internship Global Go-to-Market Sport 360 | Herzogenaurach, Germany | EUR 1,300–2,100 / month (est.) | English (likely)
-    https://about.puma.com/en/jobs/internship-global-go-market-sport-360-r44654
+NEW POSTINGS (0)
+  none today
 
-NEW 'MAYBE' POSTINGS (8)
-[5] Mastercard – Manager, Product Commercialization | London, United Kingdom, EC4R 3AB | Dublin 18, Ireland | GBP 28,000–38,000 / year (est.) | English (likely)
-    https://careers.mastercard.com/us/en/job/R-289113/Manager-Product-Commercialization
-[4] Coca-Cola Europacific Partners – Analyst, DIS Commercial SCDMNT | Varna City, Varna, Bulgaria | Sofia, Sofia-grad, Bulgaria | EUR 28,000–40,000 / year (est.) | English
-    https://www.ccep.jobs/en/job/varna/analyst-dis-commercial-scdmnt/1299/47287399680
-[4] FC Schalke 04 – Werkstudent (m/w/d) Service | Gelsenkirchen, Nordrhein-Westfalen, Deutschland | EUR 1,300–2,100 / month (est.) | English
-    https://schalke04.softgarden.io/job/69045136/Werkstudent-m-w-d-Service?jobDbPVId=291937326&l=en
-[4] PUMA – Manager Application Management Digital Product Solutions (12 months) | Herzogenaurach, Germany | EUR 45,000–55,000 / year (est.) | English
-    https://about.puma.com/en/jobs/manager-application-management-digital-product-solutions-12-months-r43275
-[4] PUMA – Internship Energy, Culture & Collaborations | Herzogenaurach, Germany | EUR 1,300–2,100 / month (est.) | English (likely)
-    https://about.puma.com/en/jobs/internship-energy-culture-collaborations-r44656
-[4] Procter & Gamble – Entra ID & Tier 0 Trainee | WARSAW, Poland | EUR 30,000–45,000 / year (est.) | languages n/a
-    https://www.pgcareers.com/global/en/job/R000161331/Entra-ID-Tier-0-Trainee
-[4] Red Bull – Key Account Specialist - QSR, Catering & Vending | Lisbon, Lisbon, PT | EUR 18,000–24,000 / year (est.) | English (likely)
-    https://jobs.smartrecruiters.com/RedBull/744000164040344-key-account-specialist-qsr-catering-vending
-[3] Red Bull – Event Marketing Manager | Prague, Prague, CZ | EUR 28,000–40,000 / year (est.) | languages n/a
-    https://jobs.smartrecruiters.com/RedBull/744000164090439-event-marketing-manager-
+NEW 'MAYBE' POSTINGS (1)
+[2] EDP – Strategic Business Analyst | Lisboa, PT | EUR 18,000–24,000 / year (est.) | English, Portuguese
+    https://jobs.edp.com/job/Lisboa-Strategic-Business-Analyst/1460826033/
 
 CLOSING WITHIN 7 DAYS (8)
 [5] Coca-Cola Europacific Partners – Field Sales Representative, St Albans | St Albans, East Of England, United Kingdom | £32,484 /year (posted) | English (likely)
@@ -54,7 +25,7 @@ CLOSING WITHIN 7 DAYS (8)
 [3] EDP – Health & Safety Analyst | Madrid, ES | EUR 25,000–33,000 / year (est.) | English
     https://jobs.edp.com/job/Madrid-Health-&-Safety-Analyst/1447532733/  (deadline 2026-11-30)
 
-SOURCES WITH PROBLEMS (42)
+SOURCES WITH PROBLEMS (39)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
@@ -83,18 +54,15 @@ Call log:
   FC Barcelona (html): disabled 
   FC Bayern München (successfactors): ERROR RuntimeError: HTTP 403
   Formula 1 (html): ERROR RuntimeError: HTTP 403 on https://corp.formula1.com/careers/
-  IMG (incl. IMG Licensing) (workday): ERROR RuntimeError: workday HTTP 429 for wwecorp.wd5.myworkdayjobs.com/IMG
   IOC (html): ZERO (usually has jobs) 
   Leinster Rugby (html): disabled 
-  Olympic Channel Services / OBS (teamtailor): ZERO (usually has jobs) 
+  PUMA (puma): ERROR HTTPError: 500 Server Error: 500 Service unavailable (with message) for url: https://about.puma.com/dd_job_search
   RCS Sport / RCS MediaGroup (html): ERROR RuntimeError: HTTP 404 on https://www.rcsmediagroup.it/lavora-con-noi/
   Real Madrid (html): disabled 
   Relevent Sports (html): ERROR RuntimeError: HTTP 404 on https://www.relevent.com/careers
   SPORTFIVE (html): ERROR RuntimeError: HTTP 403 on https://jobs.sportfive.com/
   The Coca-Cola Company (workday): ERROR RuntimeError: workday HTTP 429 for coke.wd1.myworkdayjobs.com/coca-cola-careers
   TSG Hoffenheim (html): ERROR RuntimeError: HTTP 403 on https://www.tsg-hoffenheim.de/tsg/karriere/uebersicht
-  Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
-  WME Group (workday): ERROR RuntimeError: workday HTTP 429 for wmeimg.wd1.myworkdayjobs.com/WMEGRP
   WTA (html): disabled 
   Banca Generali (html): ERROR RuntimeError: HTTP 403 on https://www.bancagenerali.com/careers/work-with-us
   Bank of Ireland (incl. Davy) (html): ZERO (usually has jobs) 
