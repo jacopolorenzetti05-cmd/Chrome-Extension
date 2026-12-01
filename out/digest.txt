@@ -1,98 +1,104 @@
-Job Radar – 2026-11-30
+Job Radar – 2026-12-01
 
-NEW POSTINGS (19)
+NEW POSTINGS (21)
+[10] Bosch – Pflichtpraktikum im Bereich Marketing und Business Communications | Stuttgart, BW, DE | EUR 1,300–2,100 / month (est.) | German, English
+    https://jobs.smartrecruiters.com/BoschGroup/744000164560335-pflichtpraktikum-im-bereich-marketing-und-business-communications
+[10] Bosch – Praktikum im Bereich Commercial Excellence | München, BY, DE | EUR 1,300–2,100 / month (est.) | German, English
+    https://jobs.smartrecruiters.com/BoschGroup/744000164342859-praktikum-im-bereich-commercial-excellence
+[10] Kering – KERING EYEWEAR Junior International Key Accounts Sales Manager | Milano, Milano, Italy | 38.000 € /year (posted) | English, Italian
+    https://careers.kering.com/careers/job/563705893255511
+[9] Bosch – Pflichtpraktikum Bosch Management Consulting - Innovation Pricing, Marketing & Sales | Gerlingen, BW, DE | EUR 1,300–2,100 / month (est.) | German (likely)
+    https://jobs.smartrecruiters.com/BoschGroup/744000164543379-pflichtpraktikum-bosch-management-consulting-innovation-pricing-marketing-sales
+[9] Bosch – Praktikum im Vertrieb - Key Account Management | Leinfelden-Echterdingen, BW, DE | EUR 1,300–2,100 / month (est.) | German (likely)
+    https://jobs.smartrecruiters.com/BoschGroup/744000164539069-praktikum-im-vertrieb-key-account-management
 [9] Bosch – Praktikum Marketing & Customer Success bei Bosch OfficeOn | Leinfelden-Echterdingen, BW, DE | EUR 1,300–2,100 / month (est.) | German (likely)
-    https://jobs.smartrecruiters.com/BoschGroup/744000164330639-praktikum-marketing-customer-success-bei-bosch-officeon
-[9] Bosch – Pflichtpraktikum im Bereich Prozessmanagement & AI Transformation | Stuttgart, BW, DE | EUR 1,300–2,100 / month (est.) | German, English
-    https://jobs.smartrecruiters.com/BoschGroup/744000164296049-pflichtpraktikum-im-bereich-prozessmanagement-ai-transformation
-[9] Bosch – Praktikum Produkt Controlling im Halbleiterwerk | Reutlingen, BW, DE | EUR 1,300–2,100 / month (est.) | German, English
-    https://jobs.smartrecruiters.com/BoschGroup/744000164290460-praktikum-produkt-controlling-im-halbleiterwerk
-[9] Bosch – Pflichtpraktikum KI & Digital Transformation im Projektmanagement | Lohr am Main, BY, DE | EUR 1,300–2,100 / month (est.) | German, English
-    https://jobs.smartrecruiters.com/BoschGroup/744000164246034-pflichtpraktikum-ki-digital-transformation-im-projektmanagement
-[8] Bosch – Pflichtpraktikum im Bereich Automotive Einkauf - Supply Chain Risk Management | Stuttgart, BW, DE | EUR 1,300–2,100 / month (est.) | German, English
-    https://jobs.smartrecruiters.com/BoschGroup/744000164304965-pflichtpraktikum-im-bereich-automotive-einkauf-supply-chain-risk-management
-[8] Bosch – Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.) | Reutlingen, BW, DE | EUR 1,300–2,100 / month (est.) | German, English
-    https://jobs.smartrecruiters.com/BoschGroup/744000164245939-werkstudent-im-bereich-entwicklung-webanwendung-im-projektmanagement-umfeld-w-m-div-
-[8] Red Bull – Junior Controller - Media Business | Elsbethen, Salzburg, AT | EUR 2.362 /month (posted) | English (likely)
-    https://jobs.smartrecruiters.com/RedBull/744000164319066-junior-controller-media-business
-[8] Salesforce – Summer 2027 Intern - Sales Development, Public Sector | Virginia - Mclean | EUR 800–1,500 / month (est.) | languages n/a
-    https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Summer-2027-Intern---Sales-Development--Public-Sector_JR360458-1
-[7] Red Bull – Internship International Q-Commerce | Elsbethen, Salzburg, AT | € 2.221,00 /month (posted) | English
-    https://jobs.smartrecruiters.com/RedBull/744000164306409-internship-international-q-commerce
-[6] Boston Consulting Group – Working Student—Finance – Time & Billing (all genders) | München, Germany | EUR 1,300–2,100 / month (est.) | English (likely)
-    https://careers.bcg.com/global/en/job/67835/Working-Student-Finance-Time-Billing-all-genders
-[6] DFL / Bundesliga International – Praktikant/in Media Days (m/w/d) | Bundesliga Media Köln, Germany | EUR 1,300–2,100 / month (est.) | German (likely)
-    https://dfl-group.careers.hibob.com/jobs/6a289993-4d32-4d53-8c18-905ffacbdc8a
-[6] Decathlon (France HQ) – OFFRE DE STAGE - MARKETING ACTIVATION | Chamonix-Mont-Blanc, Auvergne-Rhône-Alpes, France | EUR 700–1,600 / month (est.) | French (likely)
-    https://joinus.decathlon.fr/en/annonce/4714023-offre-de-stage-marketing-activation-74400-chamonix-mont-blanc
-[6] FC Augsburg – Pflichtpraktikant*in (m/w/d) Medien & Kommunikation NLZ | Augsburg, DE-BY | EUR 1,300–2,100 / month (est.) | German (likely)
-    https://jobs.fcaugsburg.de/de?id=939580
-[6] Kering – KERING FP&A Intern | Scandicci, Firenze, Italy | EUR 800–1,200 / month (est.) | English, Italian, French
-    https://careers.kering.com/careers/job/563705893175829
-[6] L'Oréal – Operations Intern Kyiv, Kyiv City, Ukraine | Kyiv | EUR 800–1,500 / month (est.) | languages n/a
-    https://careers.loreal.com/en/job/kyiv/operations-intern/3456/47370282496
-[6] UEFA – EURO Hospitality Production Assistant | Nyon | CHF 75,000–90,000 / year (est.) | English (likely)
-    https://emp.jobylon.com/jobs/399442-uefa-euro-hospitality-production-assistant/
-[4] Salesforce – Marketing Intern - February 2027 | France - Paris, France | EUR 700–1,600 / month (est.) | English, French
-    https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Marketing-Intern---February-2027_JR369613-1
-[4] Salesforce – Data Strategy Analytics Intern - February 2027 | France - Paris, France | EUR 700–1,600 / month (est.) | English, French
-    https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Strategy-Analytics-Intern---February-2027_JR368617
-[4] Salomon – INTERNSHIP -Category Merchandising Assistant Sportstyle Footwear | Annecy, FR | EUR 700–1,600 / month (est.) | English, French
-    https://jobs.smartrecruiters.com/Salomon/744000164304991-internship-category-merchandising-assistant-sportstyle-footwear
+    https://jobs.smartrecruiters.com/BoschGroup/744000164352207-praktikum-marketing-customer-success-bei-bosch-officeon
+[8] Accenture – Internship – Technology Strategy & Transformation Luxembourg as of February 2027 | Luxembourg, Luxembourg | EUR 1,500–2,200 / month (est.) | English, French, German
+    https://www.accenture.com/lu-en/careers/jobdetails?id=R00355951_en&title=Internship+%E2%80%93+Technology+Strategy+%26+Transformation+Luxembourg+as+of+February+2027
+[8] Bosch – Praktikum Global Supply Chain & Supplier Management | Ansbach, Mittelfranken, DE | EUR 1,300–2,100 / month (est.) | German, English
+    https://jobs.smartrecruiters.com/BoschGroup/744000164542969-praktikum-global-supply-chain-supplier-management
+[8] Kering – SAINT LAURENT Intern - Retail Management Central Europe W/M/D | Munich, Bavaria, Germany | EUR 1,300–2,100 / month (est.) | English (likely)
+    https://careers.kering.com/careers/job/563705893255268
+[8] Red Bull – Brand Marketing Graduate | Amsterdam, NH, NL | EUR 40,000–52,000 / year (est.) | English (likely)
+    https://jobs.smartrecruiters.com/RedBull/744000164540279-brand-marketing-graduate
+[8] Schroders – 2027 Wealth Management Internship Programme (Guernsey) | Guernsey | EUR 800–1,500 / month (est.) | English (likely)
+    https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2275
+[8] Schroders – 2027 Wealth Management Graduate Programme (Guernsey) | Guernsey | EUR 30,000–45,000 / year (est.) | English (likely)
+    https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2277
+[7] Visa – Consulting & Analytics Graduate | ES - Madrid, Spain, Spain | EUR 41,850 /year (posted) | English, Spanish
+    https://visa.wd5.myworkdayjobs.com/Visa/job/ES---Madrid-Spain/Consulting---Analytics-Graduate_REF088620W-2
+[6] Decathlon (France HQ) – Rejoins-nous en stage pour la communication du Vitalsport ! | Lavau, Grand Est, France | EUR 700–1,600 / month (est.) | French (likely)
+    https://joinus.decathlon.fr/en/annonce/4716643-rejoins-nous-en-stage-pour-la-communication-du-vitalsport-10150-lavau
+[6] Kering – SAINT LAURENT Stage Retail Operations Assistant H/F | Paris, France | EUR 700–1,600 / month (est.) | French (likely)
+    https://careers.kering.com/careers/job/563705893228349
+[6] Kering – GINORI 1735 - Order Management & Logistics Intern | Sesto Fiorentino, Firenze, Italy | EUR 800–1,200 / month (est.) | English
+    https://careers.kering.com/careers/job/563705893199889
+[6] PUMA – Internship Product Line Management Teamsport Footwear | Herzogenaurach, Germany | EUR 1,300–2,100 / month (est.) | English
+    https://about.puma.com/en/jobs/internship-product-line-management-teamsport-footwear-r44680
+[6] Red Bull – VCARB F1 Team - Brand Campaign & Activation Coordinator (Fixed -Term Contract) | Milton Keynes, England, GB | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://jobs.smartrecruiters.com/RedBull/744000164360658-vcarb-f1-team-brand-campaign-activation-coordinator-fixed-term-contract-
+[6] Unilever – Intern (Procurement) Warsaw, Mazovia | Warsaw | EUR 800–1,500 / month (est.) | languages n/a
+    https://careers.unilever.com/en/job/warsaw/intern-procurement/34155/104012019360
+[5] Kering – BALENCIAGA - Stagiaire Controlling & Consolidation Analyst - Mars 2027 - H/F | Paris, France | EUR 700–1,600 / month (est.) | English
+    https://careers.kering.com/careers/job/563705893255307
+[5] PUMA – Working Student Project Management ERP Transformation | Herzogenaurach, Germany | EUR 1,300–2,100 / month (est.) | English (likely)
+    https://about.puma.com/en/jobs/working-student-project-management-erp-transformation-r44677
 
-NEW 'MAYBE' POSTINGS (11)
-[6] Bayer 04 Leverkusen – Pflichtpraktikant Leistungsbereich U16-U19 (m/w/d) | Leverkusen, Nordrhein-Westfalen, Deutschland | EUR 1,300–2,100 / month (est.) | German (likely)
-    https://bayer04.softgarden.io/job/69057751?l=de
-[5] Red Bull – Sales and Marketing Territory Manager (Musketeer) - Glasgow | Glasgow, Scotland, GB | GBP 28,000–38,000 / year (est.) | English
-    https://jobs.smartrecruiters.com/RedBull/744000164258349-sales-and-marketing-territory-manager-musketeer-glasgow
-[4] Citi – Wealth Lending Governance Risk Policy Officer | Warsaw | EUR 28,000–40,000 / year (est.) | languages n/a
-    https://jobs.citi.com/job/warsaw/wealth-lending-governance-risk-policy-officer/287/103983627936
-[4] Coca-Cola Europacific Partners – Manager Category Management | Rotterdam (Hoofdkantoor), Zuid Holland, Netherlands | EUR 38,000–48,000 / year (est.) | languages n/a
-    https://www.ccep.jobs/en/job/rotterdam/manager-category-management/1299/47372705216
-[4] Coca-Cola HBC – Customer Care & Support Internship | Petruzzelli (EX GALETTI) |  | EUR 800–1,500 / month (est.) | English
-    https://careers.coca-colahellenic.com/en_US/careers/ProjectDetail/Customer-Care-Digital-Support-Internship/27334
-[4] PUMA – Internship Product Development Apparel | Herzogenaurach, Germany | EUR 1,300–2,100 / month (est.) | English
-    https://about.puma.com/en/jobs/internship-product-development-apparel-r44665
-[4] Red Bull – Key Account Specialist - QSR, Catering & Vending | Lisbon, Lisbon, PT | EUR 18,000–24,000 / year (est.) | English (likely)
-    https://jobs.smartrecruiters.com/RedBull/744000164272588-key-account-specialist-qsr-catering-vending
-[4] Under Armour – Sales Teammate PT (32 Hours) - Maasmechelen | Maasmechelen, BE, 3630 | EUR 36,000–44,000 / year (est.) | English (likely)
-    https://careers.underarmour.com/job/Maasmechelen-Sales-Teammate-PT-%2832-Hours%29-Maasmechelen-3630/1297952900/
-[3] Coca-Cola HBC – Market Insights Analyst |  | EUR 28,000–40,000 / year (est.) | English (likely)
-    https://careers.coca-colahellenic.com/en_US/careers/ProjectDetail/Market-Insights-Analyst/28011
-[3] HEINEKEN – CDI Commercial Sédentaire F/H - Noyal Sur Vilaine | France | EUR 36,000–45,000 / year (est.) | French (likely)
-    https://careers.theheinekencompany.com/job/heineken-france/france/cdi-commercial-sedentaire-fh-noyal-sur-vilaine
-[2] HEINEKEN – CDI Chargé de Service Client F/H - Noyal Sur Vilaine | France | EUR 36,000–45,000 / year (est.) | French (likely)
-    https://careers.theheinekencompany.com/job/heineken-france/france/cdi-charge-de-service-client-fh-noyal-sur-vilaine
+NEW 'MAYBE' POSTINGS (18)
+[8] Barclays (incl. Private Bank) – International Corporate Banking Relationship Manager - Europe - AVP | Luxembourg | EUR 1,500–2,200 / month (est.) | languages n/a
+    https://search.jobs.barclays/job/luxembourg/international-corporate-banking-relationship-manager-europe-avp/13015/104013323024
+[6] Accenture – Industrial (Strategy) Consulting Analyst (all genders) | Kronberg, Deutschland | Berlin, Deutschland | Hamburg, Deutschland | Munich, Deutschland | Stuttgart, Deutschland | EUR 45,000–55,000 / year (est.) | German (likely)
+    https://www.accenture.com/de-de/careers/jobdetails?id=R00309402_de&title=Industrial+%28Strategy%29+Consulting+Analyst+%28all+genders%29
+[6] Wasserman – Summer 2027 Internship - Brands & Properties | 54 Locations | EUR 800–1,500 / month (est.) | languages n/a
+    https://teamwass.wd5.myworkdayjobs.com/en-US/wassermancareers/job/USA-CA---Los-Angeles-HQ/Summer-2027-Internship---Brands---Properties_R5889
+[5] Accenture – Management Consulting Analyst | Dublin, Ireland | EUR 33,000–42,000 / year (est.) | languages n/a
+    https://www.accenture.com/ie-en/careers/jobdetails?id=R00334707_en&title=Management+Consulting+Analyst
+[5] Barclays (incl. Private Bank) – Private Banking Executive (Turkish Speaking) | London | GBP 28,000–38,000 / year (est.) | languages n/a
+    https://search.jobs.barclays/job/london/private-banking-executive-turkish-speaking/13015/101041080944
+[5] Barclays (incl. Private Bank) – Client Development Executive - UHNW - 12-month fixed-term-contract | London | GBP 28,000–38,000 / year (est.) | languages n/a
+    https://search.jobs.barclays/job/london/client-development-executive-uhnw-12-month-fixed-term-contract/13015/103999988512
+[5] Coca-Cola Europacific Partners – Field Sales Representative, Clacton on Sea | Colchester, East Of England, United Kingdom | £30,221 /year (posted) | English (likely)
+    https://www.ccep.jobs/en/job/colchester/field-sales-representative-clacton-on-sea/1299/47396486272
+[5] Mercedes-AMG PETRONAS F1 – Commercial Strategy Industrial Placement | Brackley, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://www.mercedesamgf1.com/careers/vacancies/899
+[4] Citi – Wealth Team Client Service Associate | San Antonio | EUR 28,000–40,000 / year (est.) | languages n/a
+    https://jobs.citi.com/job/san-antonio/wealth-team-client-service-associate/287/104049603216
+[4] PUMA – Marketing Manager - Football Specialist Account Europe | Manchester, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://about.puma.com/en/jobs/marketing-manager-football-specialist-account-europe-r44679
+[4] PUMA – Internship Teamsports Apparel | Herzogenaurach, Germany | EUR 1,300–2,100 / month (est.) | English (likely)
+    https://about.puma.com/en/jobs/internship-teamsports-apparel-r44675
+[4] UC3 (UEFA Club Competitions) – Media Rights Lawyer | Nyon | CHF 75,000–90,000 / year (est.) | English (likely)
+    https://emp.jobylon.com/jobs/399969-uc3-media-rights-lawyer/
+[4] Warner Bros. Discovery (incl. Eurosport) – E-Commerce & CRM Executive | Leavesden, Hertfordshire, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://careers.wbd.com/global/en/job/R000109076/E-Commerce-CRM-Executive
+[3] HEINEKEN – Stage - Acheteur H/F - Rueil-Malmaison (92) | France | EUR 700–1,600 / month (est.) | French (likely)
+    https://careers.theheinekencompany.com/job/heineken-france/france/stage-acheteur-hf-rueil-malmaison-92
+[3] Mastercard – Technical Program Manager II | Dublin 18, Ireland, D18 X62W | EUR 33,000–42,000 / year (est.) | English (likely)
+    https://careers.mastercard.com/us/en/job/R-294508/Technical-Program-Manager-II
 
-CLOSING WITHIN 7 DAYS (13)
+CLOSING WITHIN 7 DAYS (10)
 [8] The Coca-Cola Company – Ignite Intern - Customer & Commercial | Ireland - Dublin | United Kingdom - London, Ireland | EUR 2,000–2,800 / month (est.) | English
     https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers/job/Ireland---Dublin/Ignite-Intern---Customer---Commercial_R-149128  (deadline 2026-12-03)
-[5] Coca-Cola Europacific Partners – Field Sales Representative, St Albans | St Albans, East Of England, United Kingdom | £32,484 /year (posted) | English (likely)
-    https://www.ccep.jobs/en/job/st-albans/field-sales-representative-st-albans/1299/46968480320  (deadline 2026-11-30)
-[5] Coca-Cola Europacific Partners – Field Sales Representative, Gillingham | Maidstone, South East England, United Kingdom | £30,221 /year (posted) | English (likely)
-    https://www.ccep.jobs/en/job/maidstone/field-sales-representative-gillingham/1299/46994278080  (deadline 2026-11-30)
-[5] Coca-Cola Europacific Partners – Field Sales Representative, Tunbridge Wells | Tunbridge Wells , South East England, United Kingdom | £30,221 /year (posted) | English (likely)
-    https://www.ccep.jobs/en/job/royal-tunbridge-wells/field-sales-representative-tunbridge-wells/1299/46991500992  (deadline 2026-11-30)
 [5] Coca-Cola Europacific Partners – Field Sales Representative, Blackpool | Blackpool, North West, United Kingdom | £30,221 /year (posted) | English (likely)
     https://www.ccep.jobs/en/job/blackpool/field-sales-representative-blackpool/1299/47026880576  (deadline 2026-12-02)
-[5] Coca-Cola Europacific Partners – Field Sales Representative, Maidstone | Maidstone, South East England, United Kingdom | £30,221 /year (posted) | English (likely)
-    https://www.ccep.jobs/en/job/maidstone/field-sales-representative-maidstone/1299/47020767040  (deadline 2026-11-30)
 [5] Coca-Cola Europacific Partners – Field Sales Representative, Yeovil | Somerset, South-West England, United Kingdom | £30,221 /year (posted) | English (likely)
     https://www.ccep.jobs/en/job/england/field-sales-representative-yeovil/1299/47020766912  (deadline 2026-12-02)
 [5] EDP – Business Project Analyst Intern | Madrid, ES | EUR 700–1,100 / month (est.) | English, Spanish
     https://jobs.edp.com/job/Madrid-Business-Project-Analyst-Intern/1459735933/  (deadline 2026-12-03)
 [5] HEINEKEN – Business Development Manager - Star Pubs - Leeds | United Kingdom | £55,000 /year (posted) | English (likely)
     https://careers.theheinekencompany.com/job/heineken-uk/united-kingdom/business-development-manager-star-pubs-leeds  (deadline 2026-12-07)
+[5] HEINEKEN – Business Development Manager - Star Pubs - Edinburgh & East Lothian | United Kingdom | £55,000 /year (posted) | English (likely)
+    https://careers.theheinekencompany.com/job/heineken-uk/united-kingdom/business-development-manager-star-pubs-edinburgh-east-lothian  (deadline 2026-12-08)
+[5] Mercedes-AMG PETRONAS F1 – Commercial Strategy Industrial Placement | Brackley, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://www.mercedesamgf1.com/careers/vacancies/899  (deadline 2026-12-08)
 [4] Manchester United – Insights Analyst (12 Month FTC) | Manchester, Manchester, Manchester & London | GBP 28,000–38,000 / year (est.) | English (likely)
     https://careers.manutd.com/en/postings/d2d27c22-3d9a-4501-8ed7-ce960cf9bd35  (deadline 2026-12-07)
 [4] The Coca-Cola Company – Manager, Brand Management - UEFA EURO 2028 Activation Fixed Term Contract | United Kingdom - London, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
     https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers/job/United-Kingdom---London/Manager--Brand-Management---UEFA-EURO-2028-Activation-Fixed-Term-Contract_R-149287  (deadline 2026-12-04)
 [4] The Coca-Cola Company – Manager, Brand Management - UEFA EURO 2028 Experiential - Fixed Term Contract | United Kingdom - London, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
     https://coke.wd1.myworkdayjobs.com/en-US/coca-cola-careers/job/United-Kingdom---London/Manager--Brand-Management---UEFA-EURO-2028-Experiential---Fixed-Term-Contract_R-149290  (deadline 2026-12-04)
-[3] EDP – Health & Safety Analyst | Madrid, ES | EUR 25,000–33,000 / year (est.) | English
-    https://jobs.edp.com/job/Madrid-Health-&-Safety-Analyst/1447532733/  (deadline 2026-11-30)
 
-SOURCES WITH PROBLEMS (36)
+SOURCES WITH PROBLEMS (34)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
@@ -110,28 +116,26 @@ Call log:
   Nokia (oracle): disabled 
   Philips (phenom): disabled 
   Roland Berger (html): ZERO (usually has jobs) 
-  Visa (workday): ERROR RuntimeError: workday HTTP 429 for visa.wd5.myworkdayjobs.com/Visa
+  Salesforce (workday): ERROR RuntimeError: workday HTTP 429 for salesforce.wd12.myworkdayjobs.com/External_Career_Site
   Alpine F1 Team (html): ERROR RuntimeError: HTTP 403 on https://www.alpinecars.com/en/formula-1/careers/
   Amer Sports (workable) (workable): disabled 
   BasicNet (Kappa) (html): ERROR RuntimeError: HTTP 404 on https://www.basic.net/lavora-con-noi
-  CAA (workday): ERROR RuntimeError: workday HTTP 429 for caa.wd1.myworkdayjobs.com/Careers
   EuroLeague Basketball (html): ERROR RuntimeError: HTTP 429 on https://www.euroleaguebasketball.net/en/careers/
   European Football Clubs (EFC/ECA) (jobylon): ERROR RuntimeError: HTTP 404 on https://www.efcfootball.com/en/careers/current-opportunities
   FC Barcelona (html): disabled 
   FC Bayern München (successfactors): ERROR RuntimeError: HTTP 403
+  Formula 1 (html): ERROR RuntimeError: HTTP 403 on https://corp.formula1.com/careers/
   IOC (html): ZERO (usually has jobs) 
   Leinster Rugby (html): disabled 
   RCS Sport / RCS MediaGroup (html): ERROR RuntimeError: HTTP 404 on https://www.rcsmediagroup.it/lavora-con-noi/
   Real Madrid (html): disabled 
   Relevent Sports (html): ERROR RuntimeError: HTTP 404 on https://www.relevent.com/careers
-  SPORTFIVE (html): ERROR RuntimeError: HTTP 403 on https://jobs.sportfive.com/
+  SPORTFIVE (html): WARN (far fewer jobs than usual) 
   TSG Hoffenheim (html): ERROR RuntimeError: HTTP 403 on https://www.tsg-hoffenheim.de/tsg/karriere/uebersicht
-  Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
   WTA (html): disabled 
   Banca Generali (html): ERROR RuntimeError: HTTP 403 on https://www.bancagenerali.com/careers/work-with-us
   Bank of Ireland (incl. Davy) (html): ZERO (usually has jobs) 
   BNP Paribas (Wealth Management, BNL, BGL) (html): ERROR RuntimeError: HTTP 403 on https://group.bnpparibas/en/careers/all-job-offers?q=wealth
-  EFG International (html): ERROR RuntimeError: HTTP 403 on https://www.efginternational.com/careers.html
   Julius Baer (workday): ERROR RuntimeError: workday HTTP 429 for juliusbaer.wd3.myworkdayjobs.com/External
   Lombard Odier (workday): ERROR RuntimeError: workday HTTP 429 for lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers
   Rothschild & Co (workday): ERROR RuntimeError: workday HTTP 429 for rothschildandco.wd3.myworkdayjobs.com/Rothschildandco_Lateral
