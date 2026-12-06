@@ -1,92 +1,28 @@
-Job Radar – 2026-12-05
+Job Radar – 2026-12-06
 
-NEW POSTINGS (22)
-[9] Accenture – Internship – Enterprise Arch - Technology Strategy & Transformation Luxembourg | Luxembourg, Luxembourg | EUR 1,500–2,200 / month (est.) | English
-    https://www.accenture.com/lu-en/careers/jobdetails?id=R00377519_en&title=Internship+%E2%80%93+Enterprise+Arch+-+Technology+Strategy+%26+Transformation+Luxembourg
-[9] Bosch – Praktikum im Projektcontrolling | Hildesheim, NDS, DE | EUR 1,300–2,100 / month (est.) | German, English
-    https://jobs.smartrecruiters.com/BoschGroup/744000165251539-praktikum-im-projektcontrolling
-[8] Bosch – Junior Sales Manager (w/m/div.) für sicherheitstechnische Anlagen | Eschborn, HE, DE (remote) | EUR 45,000–55,000 / year (est.) | German (likely)
-    https://jobs.smartrecruiters.com/BoschGroup/744000165298528-junior-sales-manager-w-m-div-fur-sicherheitstechnische-anlagen
-[8] Bosch – Praktikum Softwareentwicklung im Projektmanagement-Umfeld | Reutlingen, BW, DE | EUR 1,300–2,100 / month (est.) | German (likely)
-    https://jobs.smartrecruiters.com/BoschGroup/744000165218719-praktikum-softwareentwicklung-im-projektmanagement-umfeld
-[8] L'Oréal – Marketing Intern — Couture Brands — L’Oréal Luxe Kyiv, Kyiv City, Ukraine | Kyiv | EUR 800–1,500 / month (est.) | languages n/a
-    https://careers.loreal.com/en/job/kyiv/marketing-intern-couture-brands-l-oreal-luxe/3456/47497955200
-[8] L'Oréal – Marketing Intern — L’Oréal Paris Elseve — Consumer Products Division Kyiv, Kyiv City, Ukraine | Kyiv | EUR 800–1,500 / month (est.) | languages n/a
-    https://careers.loreal.com/en/job/kyiv/marketing-intern-l-oreal-paris-elseve-consumer-products-division/3456/47497954752
-[8] Microsoft – Account Management INTERN | Germany, Multiple Locations, Multiple Locations | € 2,409.00 /month (posted) | English, German
-    https://apply.careers.microsoft.com/careers/job/1970393557025642
-[8] Procter & Gamble – Brand Management Internship | PACO DE ARCOS, LISBON, Portugal | EUR 800–1,100 / month (est.) | languages n/a
-    https://www.pgcareers.com/global/en/job/R000164042/Brand-Management-Internship
-[8] Unilever – Trade Marketing Intern Warsaw, Mazovia | Warsaw | EUR 800–1,500 / month (est.) | languages n/a
-    https://careers.unilever.com/en/job/warsaw/trade-marketing-intern/34155/104173494160
-[6] Accenture – Jr. Consultant, Service Transformation | Amsterdam, Netherlands | EUR 38,000–48,000 / year (est.) | English, Dutch
-    https://www.accenture.com/nl-en/careers/jobdetails?id=R00377902_en&title=Jr.+Consultant%2C+Service+Transformation
-[6] Decathlon (France HQ) – Stagiaire Coordination & Opérations - Don de produits Monde - H/F | Villeneuve-d'Ascq, Hauts-de-France, France | EUR 700–1,600 / month (est.) | French (likely)
-    https://joinus.decathlon.fr/en/annonce/4722359-stagiaire-coordination-operations-don-de-produits-monde-hf-59650-villeneuve-dascq
-[6] FDJ United (Kindred) – Assistant Chargé de Sponsoring – F/H – Stage | BOULOGNE-BILLANCOURT, France | EUR 700–1,600 / month (est.) | French (likely)
-    https://careers.fdjunited.com/en/job/boulogne-billancourt/assistant-charge-de-sponsoring-f-h-stage/3226/47480700928
-[6] Kering – KERING EYEWEAR Stagiaire - Product Management | Padova, Padova, Italy | €800 /month (posted) | English
-    https://careers.kering.com/careers/job/563705893274314
-[6] Red Bull – Internship International Category | Elsbethen, Salzburg, AT | € 2.221,00 /month (posted) | English
-    https://jobs.smartrecruiters.com/RedBull/744000165305179-internship-international-category
-[5] Barilla – Internal Audit Internship |  | EUR 800–1,500 / month (est.) | English, Italian
-    https://jobs.barillagroup.com/job/Parma-Internal-Audit-Internship-Parm-Parma/1463449833/
-[5] Kering – BALENCIAGA - Events Intern - March 2027 (F/M) | Paris, France | EUR 700–1,600 / month (est.) | English
-    https://careers.kering.com/careers/job/563705893265114
-[5] Salomon – INTERNSHIP - Junior Nordic Marketing Coordinator M/F/X | Annecy, FR | €700 (posted) | English
-    https://jobs.smartrecruiters.com/Salomon/744000165293420-internship-junior-nordic-marketing-coordinator-m-f-x
-[5] Salomon – STAGE - Wintersports Content Marketing M/F/X | Annecy, FR | EUR 700–1,600 / month (est.) | English, French
-    https://jobs.smartrecruiters.com/Salomon/744000165289746-stage-wintersports-content-marketing-m-f-x
-[5] Unilever – Junior Associate - Communication (interne et externe) & Affaires Publiques - Stage 6 mois à partir de Janvier 2027 Rueil-Malmaison, Île-de-France Region | Rueil Malmaison | EUR 800–1,500 / month (est.) | languages n/a
-    https://careers.unilever.com/en/job/rueil-malmaison/junior-associate-communication-interne-et-externe-and-affaires-publiques-stage-6-mois-a-partir-de-j/34155/104165375920
-[4] Decathlon (France HQ) – Traffic Manager & CRM Junior (H/F) - Stage 6 mois | Annecy, Auvergne-Rhône-Alpes, France | EUR 700–1,600 / month (est.) | French (likely)
-    https://joinus.decathlon.fr/en/annonce/4722115-traffic-manager-crm-junior-hf-stage-6-mois-74940-annecy
-[4] Under Armour – Sales Representative, Wholesale - Gran Canaria (Remote) | Remote, ES | €35,000.00-€40,000.00 (posted) | English, Spanish
-    https://careers.underarmour.com/job/Remote-Sales-Representative%2C-Wholesale-Gran-Canaria-%28Remote%29/1455879000/
-[3] Salomon – Trade Marketing Specialist (CDD) | Vaulx-Milieu, FR | EUR 36,000–45,000 / year (est.) | English, French
-    https://jobs.smartrecruiters.com/Salomon/744000165260279-trade-marketing-specialist-cdd-
+NEW POSTINGS (1)
+[8] Kering – KERING EYEWEAR Junior Events Specialist | Milano, Milano, Italy | 29.000€ (posted) | English, Italian
+    https://careers.kering.com/careers/job/563705893282588
 
-NEW 'MAYBE' POSTINGS (14)
-[8] Red Bull – International Key Account Manager - Discount | Elsbethen, Salzburg, AT | € 2.879 /month (posted) | English
-    https://jobs.smartrecruiters.com/RedBull/744000165201960-international-key-account-manager-discount
-[6] Boston Consulting Group – Accounting Trainee | Milano, Milano, Italy | EUR 30,000–38,000 / year (est.) | English (likely)
-    https://careers.bcg.com/global/en/job/69353/Accounting-Trainee
-[6] Coca-Cola Europacific Partners – Zentraler Key Account Manager Getränkefachmärkte (all genders) | Berlin Friedrichshain, Berlin, Germany | EUR 45,000–55,000 / year (est.) | English
-    https://www.ccep.jobs/en/job/friedrichshain/zentraler-key-account-manager-getrankefachmarkte-all-genders/1299/47489145856
-[6] Pictet – Client Relationship Officer (m/f/d) | Germany - Stuttgart - Activity area (1) Experienced Professionals | EUR 45,000–55,000 / year (est.) | English, German
-    https://career012.successfactors.eu/career?company=banquepict&career_ns=job_listing&career_job_req_id=125524&navBarLevel=JOB_SEARCH
-[6] Red Bull – MUSKETEER DAYTIME - SALES AND MARKETING SPECIALIST - MILANO | Milan, Lombardy, IT | € 28.800 /year (posted) | English (likely)
-    https://jobs.smartrecruiters.com/RedBull/744000165265499-musketeer-daytime-sales-and-marketing-specialist-milano
-[6] Red Bull – Außendienst Handel / Field Sales Manager (Striker) - Augsburg | Augsburg, BY, DE | EUR 45,000–55,000 / year (est.) | German, English
-    https://jobs.smartrecruiters.com/RedBull/744000165188677-au-endienst-handel-field-sales-manager-striker-augsburg
-[5] Arsenal – Licensing Executive | London, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
-    https://careers.arsenal.com/jobs/8660991-licensing-executive
-[5] Boston Consulting Group – BCG Summer Internship 2027, Uzbekistan | Tashkent, Uzbekistan | EUR 800–1,500 / month (est.) | English (likely)
-    https://careers.bcg.com/global/en/job/60200/BCG-Summer-Internship-2027-Uzbekistan
-[5] Boston Consulting Group – BCG Summer Internship 2027, Azerbaijan | Baku, Azerbaijan | EUR 800–1,500 / month (est.) | English (likely)
-    https://careers.bcg.com/global/en/job/60209/BCG-Summer-Internship-2027-Azerbaijan
-[5] Legends (Europe) – Hospitality Manager | Manchester, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
-    https://eujobs.legendsglobal.com/jobs/8843347-hospitality-manager
-[5] Legends (Europe) – Premium Sales Manager | London, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
-    https://eujobs.legendsglobal.com/jobs/8842571-premium-sales-manager
-[3] Red Bull – Musketier (Account Manager Gastronomie) - Region Bern | Bern, BE, CH (remote) | EUR 36,000–44,000 / year (est.) | German, English, French
-    https://jobs.smartrecruiters.com/RedBull/744000165231969-musketier-account-manager-gastronomie-region-bern
-[3] Warner Bros. Discovery (incl. Eurosport) – OTC Analyst (Fixed-term contract) | Warsaw, Masovian, Poland | EUR 28,000–40,000 / year (est.) | languages n/a
-    https://careers.wbd.com/global/en/job/R000110167/OTC-Analyst-Fixed-term-contract
+NEW 'MAYBE' POSTINGS (1)
 [3] Warner Bros. Discovery (incl. Eurosport) – FP&A Analyst | Warsaw, Masovian, Poland | EUR 28,000–40,000 / year (est.) | English (likely)
-    https://careers.wbd.com/global/en/job/R000110187/FP-A-Analyst
+    https://careers.wbd.com/global/en/job/R000110186/FP-A-Analyst
 
-CLOSING WITHIN 7 DAYS (4)
+CLOSING WITHIN 7 DAYS (6)
+[6] Newcastle United – VIP Hospitality & Administration Coordinator | Newcastle upon Tyne, England, GB | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://careers.newcastleunited.com/job/vip-hospitality-and-administration-coordinator-6108089  (deadline 2026-12-13)
 [5] Mercedes-AMG PETRONAS F1 – Commercial Strategy Industrial Placement | Brackley, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
     https://www.mercedesamgf1.com/careers/vacancies/899  (deadline 2026-12-08)
 [5] Schroders – Project Manager - Wealth Transformation - Temp | London, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
     https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2178  (deadline 2026-12-09)
 [4] Manchester United – Insights Analyst (12 Month FTC) | Manchester, Manchester, Manchester & London | GBP 28,000–38,000 / year (est.) | English (likely)
     https://careers.manutd.com/en/postings/d2d27c22-3d9a-4501-8ed7-ce960cf9bd35  (deadline 2026-12-07)
+[4] UC3 (UEFA Club Competitions) – Media Rights Lawyer | Nyon | CHF 75,000–90,000 / year (est.) | English (likely)
+    https://emp.jobylon.com/jobs/399969-uc3-media-rights-lawyer/  (deadline 2026-12-13)
 [2] EDP – Strategic Business Analyst | Lisboa, PT | EUR 18,000–24,000 / year (est.) | English, Portuguese
     https://jobs.edp.com/job/Lisboa-Strategic-Business-Analyst/1460826033/  (deadline 2026-12-09)
 
-SOURCES WITH PROBLEMS (41)
+SOURCES WITH PROBLEMS (43)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
@@ -101,6 +37,7 @@ Call log:
   - navigating to "https://www.mckinsey.com/careers/search-jobs?query=intern", waiting until "domcontentloaded"
 
   Merlin Entertainments (html): disabled 
+  Microsoft (eightfold): ERROR HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=&start=0&num=100
   Nokia (oracle): disabled 
   Philips (phenom): disabled 
   Roland Berger (html): ZERO (usually has jobs) 
@@ -124,6 +61,7 @@ Call log:
   SPORTFIVE (html): ERROR RuntimeError: HTTP 403 on https://jobs.sportfive.com/
   The Coca-Cola Company (workday): ERROR RuntimeError: workday HTTP 429 for coke.wd1.myworkdayjobs.com/coca-cola-careers
   TSG Hoffenheim (html): ERROR RuntimeError: HTTP 403 on https://www.tsg-hoffenheim.de/tsg/karriere/uebersicht
+  UEFA (jobylon): ZERO (usually has jobs) 
   Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
   WME Group (workday): ERROR RuntimeError: workday HTTP 429 for wmeimg.wd1.myworkdayjobs.com/WMEGRP
   WTA (html): disabled 
