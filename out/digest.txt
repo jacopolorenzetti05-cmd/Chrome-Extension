@@ -1,14 +1,13 @@
-Job Radar – 2026-12-12
+Job Radar – 2026-12-13
 
-NEW POSTINGS (1)
-[6] SPORTFIVE – (Pflicht-)Praktikantin oder -praktikant (W/M/D) Marketing - Team Hertha BSC |  | EUR 800–1,500 / month (est.) | languages n/a
-    https://jobs.sportfive.com/job/Berlin-%28Pflicht-%29Praktikantin-oder-praktikant-%28WMD%29-Marketing-Team-Hertha-BSC-14053/1155206455/
+NEW POSTINGS (0)
+  none today
 
 NEW 'MAYBE' POSTINGS (1)
-[4] SPORTFIVE – Manager Sales (m/w/d) Hannover 96 |  | EUR 28,000–40,000 / year (est.) | languages n/a
-    https://jobs.sportfive.com/job/Hannover-Manager-Sales-%28mwd%29-Hannover-96-30169/1379183055/
+[5] Nike (EMEA) – Floor Manager (Coach - Commercial ) - 40hr - Bournemouth | Bournemouth, Dorset, GB | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://careers.nike.com/floor-manager-coach-commercial-40hr-bournemouth/job/R-98830
 
-CLOSING WITHIN 7 DAYS (8)
+CLOSING WITHIN 7 DAYS (9)
 [6] Newcastle United – VIP Hospitality & Administration Coordinator | Newcastle upon Tyne, England, GB | GBP 28,000–38,000 / year (est.) | English (likely)
     https://careers.newcastleunited.com/job/vip-hospitality-and-administration-coordinator-6108089  (deadline 2026-12-13)
 [5] Arsenal – International Retail Manager | London, United Kingdom | GBP 2,000–3,500 / month (est.) | English (likely)
@@ -19,6 +18,8 @@ CLOSING WITHIN 7 DAYS (8)
     https://www.ccep.jobs/en/job/rotterdam/meewerkstage-digital-marketing-and-e-commerce/1299/45919919680  (deadline 2026-12-18)
 [5] Coca-Cola Europacific Partners – Field Sales Representative, Clacton on Sea | Colchester, East Of England, United Kingdom | £30,221 /year (posted) | English (likely)
     https://www.ccep.jobs/en/job/colchester/field-sales-representative-clacton-on-sea/1299/47396486272  (deadline 2026-12-15)
+[5] Liverpool FC – Casual Hospitality Hosts | Anfield Stadium, Anfield Road Anfield Liverpool, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://jobsearch.liverpoolfc.com/jobs/job/Casual-Hospitality-Hosts/1550  (deadline 2026-12-20)
 [4] Arsenal – Culture Marketing Executive | London, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
     https://careers.arsenal.com/jobs/8660517-culture-marketing-executive  (deadline 2026-12-17)
 [4] Mercedes-AMG PETRONAS F1 – TechBar Analyst | Brackley, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
@@ -26,7 +27,7 @@ CLOSING WITHIN 7 DAYS (8)
 [4] UC3 (UEFA Club Competitions) – Media Rights Lawyer | Nyon | CHF 75,000–90,000 / year (est.) | English (likely)
     https://emp.jobylon.com/jobs/399969-uc3-media-rights-lawyer/  (deadline 2026-12-13)
 
-SOURCES WITH PROBLEMS (36)
+SOURCES WITH PROBLEMS (39)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
@@ -48,22 +49,25 @@ Call log:
   Alpine F1 Team (html): ERROR RuntimeError: HTTP 403 on https://www.alpinecars.com/en/formula-1/careers/
   Amer Sports (workable) (workable): disabled 
   BasicNet (Kappa) (html): ERROR RuntimeError: HTTP 404 on https://www.basic.net/lavora-con-noi
+  CAA (workday): ERROR RuntimeError: workday HTTP 429 for caa.wd1.myworkdayjobs.com/Careers
   EuroLeague Basketball (html): ERROR RuntimeError: HTTP 429 on https://www.euroleaguebasketball.net/en/careers/
   European Football Clubs (EFC/ECA) (jobylon): ERROR RuntimeError: HTTP 404 on https://www.efcfootball.com/en/careers/current-opportunities
   FC Barcelona (html): disabled 
   FC Bayern München (successfactors): ERROR RuntimeError: HTTP 403
   Formula 1 (html): ERROR RuntimeError: HTTP 403 on https://corp.formula1.com/careers/
+  IMG (incl. IMG Licensing) (workday): ERROR RuntimeError: workday HTTP 429 for wwecorp.wd5.myworkdayjobs.com/IMG
   Leinster Rugby (html): disabled 
   Premier League (pinpoint): ZERO (usually has jobs) 
   RCS Sport / RCS MediaGroup (html): ERROR RuntimeError: HTTP 404 on https://www.rcsmediagroup.it/lavora-con-noi/
   Real Madrid (html): disabled 
   Relevent Sports (html): ERROR RuntimeError: HTTP 404 on https://www.relevent.com/careers
+  SPORTFIVE (html): ERROR RuntimeError: HTTP 403 on https://jobs.sportfive.com/
   The Coca-Cola Company (workday): ERROR RuntimeError: workday HTTP 429 for coke.wd1.myworkdayjobs.com/coca-cola-careers
   TSG Hoffenheim (html): ERROR RuntimeError: HTTP 403 on https://www.tsg-hoffenheim.de/tsg/karriere/uebersicht
   UEFA (jobylon): ZERO (usually has jobs) 
   Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
+  WME Group (workday): ERROR RuntimeError: workday HTTP 429 for wmeimg.wd1.myworkdayjobs.com/WMEGRP
   WTA (html): disabled 
-  Banca Generali (html): ERROR RuntimeError: HTTP 403 on https://www.bancagenerali.com/careers/work-with-us
   BNP Paribas (Wealth Management, BNL, BGL) (html): ERROR RuntimeError: HTTP 403 on https://group.bnpparibas/en/careers/all-job-offers?q=wealth
   EFG International (html): ERROR RuntimeError: HTTP 403 on https://www.efginternational.com/careers.html
   Julius Baer (workday): ERROR RuntimeError: workday HTTP 429 for juliusbaer.wd3.myworkdayjobs.com/External
