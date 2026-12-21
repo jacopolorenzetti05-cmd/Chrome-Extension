@@ -1,26 +1,52 @@
-Job Radar – 2026-12-20
+Job Radar – 2026-12-21
 
-NEW POSTINGS (0)
-  none today
+NEW POSTINGS (5)
+[10] Bosch – Internship in Product Management and Digital Strategy | München, BY, DE | EUR 1,300–2,100 / month (est.) | German, English
+    https://jobs.smartrecruiters.com/BoschGroup/744000168208732-internship-in-product-management-and-digital-strategy
+[9] Ferrero – Praktikant Trade Marketing - Innovation & Shopper Marketing (w/m/d) | Frankfurt am Main, DE | EUR 1,300–2,100 / month (est.) | German (likely)
+    https://www.ferrerocareers.com/int/en/jobs/praktikant-trade-marketing-innovation-shopper-marketing-wmd
+[8] Red Bull – Praktikum Kommunikation Red Bull Österreich | Fuschl, Salzburg, AT | € 2.221,00 /month (posted) | German (likely)
+    https://jobs.smartrecruiters.com/RedBull/744000168209430-praktikum-kommunikation-red-bull-osterreich
+[8] Red Bull – Praktikum Culture Marketing Red Bull Österreich | Vienna, Vienna, AT | € 2.221,00 /month (posted) | German, English
+    https://jobs.smartrecruiters.com/RedBull/744000168202449-praktikum-culture-marketing-red-bull-osterreich
+[5] Salomon – INTERNSHIP - Paid Media Assistant M/F/X | Annecy, Auvergne-Rhône-Alpes, FR | €700 /month (posted) | English (likely)
+    https://jobs.smartrecruiters.com/Salomon/744000168213910-internship-paid-media-assistant-m-f-x
 
-NEW 'MAYBE' POSTINGS (1)
-[2] Decathlon (France HQ) – Chargé-e​ ​de​ ​Clientèle​ ​(H/F) | Auvergne-Rhône-Alpes, France | EUR 36,000–45,000 / year (est.) | French (likely)
-    https://joinus.decathlon.fr/en/annonce/4744811-charge-e-de-clientele-hf-rhone
+NEW 'MAYBE' POSTINGS (10)
+[6] Kering – KERING HRIS Regional Analyst – Europe | Milano, Milano, Italy | 32 500 € /year (posted) | English, Italian
+    https://careers.kering.com/careers/job/563705893381029
+[5] CAA – Account Manager - Events & Hospitality | London, United Kingdom, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://caa.wd1.myworkdayjobs.com/Careers/job/London-United-Kingdom/Account-Manager---Events---Hospitality_JR9660
+[5] PUMA – Junior Designer Innovation Footwear | Herzogenaurach, Germany | EUR 45,000–55,000 / year (est.) | English (likely)
+    https://about.puma.com/en/jobs/junior-designer-innovation-footwear-r44953
+[4] 1. FC Köln – Projektmanager*in Stiftung 1. FC Köln (m/w/d) | Köln | EUR 45,000–55,000 / year (est.) | German (likely)
+    https://effzeh.jobs.personio.de/job/2936239
+[4] CAA – Royalty Analyst | London, United Kingdom (Pancras Sq), United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://caa.wd1.myworkdayjobs.com/Careers/job/London-United-Kingdom-Pancras-Sq/Royalty-Analyst_JR9667
+[4] H&M Group – Commercial Business Analyst - Sales Market Sweden | Stockholm, Stockholms län, SE | EUR 28,000–40,000 / year (est.) | English
+    https://jobs.smartrecruiters.com/HMGroup/744000168213584-commercial-business-analyst-sales-market-sweden
+[4] IMG (incl. IMG Licensing) – Manager, Marketing, Sport 24 | London, UK, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://wwecorp.wd5.myworkdayjobs.com/IMG/job/London-UK/Manager--Marketing--Sport-24_R0009031
+[3] CAA – Account Executive - Talent & Influencer | London, United Kingdom, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://caa.wd1.myworkdayjobs.com/Careers/job/London-United-Kingdom/Account-Executive---Talent---Influencer_JR9651
+[3] Decathlon (France HQ) – Global Media Strategist - SPORTS | Villeneuve-d'Ascq, Hauts-de-France, France | EUR 36,000–45,000 / year (est.) | English (likely)
+    https://joinus.decathlon.fr/en/annonce/4656835-global-media-strategist-sports-59650-villeneuve-dascq
+[2] Nike (EMEA) – Nike Addetto Alle Vendite (Athlete) - Nike PALMANOVA - Contratto a Chiamata | Palma Nova, Udine, IT | EUR 28,000–35,000 / year (est.) | Italian (likely)
+    https://careers.nike.com/nike-addetto-alle-vendite-athlete-nike-palmanova-contratto-a-chiamata/job/R-99120
 
-CLOSING WITHIN 7 DAYS (2)
+CLOSING WITHIN 7 DAYS (3)
+[9] Ferrero – Praktikant Trade Marketing - Innovation & Shopper Marketing (w/m/d) | Frankfurt am Main, DE | EUR 1,300–2,100 / month (est.) | German (likely)
+    https://www.ferrerocareers.com/int/en/jobs/praktikant-trade-marketing-innovation-shopper-marketing-wmd  (deadline 2026-12-21)
 [6] Formula E – Teams & Manufacturers Partnerships Coordinator | London, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
     https://careers.fiaformulae.com/jobs/8888577-teams-manufacturers-partnerships-coordinator  (deadline 2026-12-22)
-[5] Liverpool FC – Casual Hospitality Hosts | Anfield Stadium, Anfield Road Anfield Liverpool, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
-    https://jobsearch.liverpoolfc.com/jobs/job/Casual-Hospitality-Hosts/1550  (deadline 2026-12-20)
+[4] EDP – Project Development Associate | Edinburgh, United Kingdom | GBP 28,000–38,000 / year (est.) | English
+    https://jobs.edp.com/job/Edinburgh-Project-Development-Associate/1466693033/  (deadline 2026-12-26)
 
-SOURCES WITH PROBLEMS (47)
+SOURCES WITH PROBLEMS (36)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
-  Barilla (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='jobs.barillagroup.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.barillagroup.com', port=443) at 0x7f2100674590>, 'Connection to jobs.barillagroup.com timed out. (connect timeout=30)'))
-  EDP (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='jobs.edp.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.edp.com', port=443) at 0x7f20ec262240>, 'Connection to jobs.edp.com timed out. (connect timeout=30)'))
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
   Equinor (workday): ERROR RuntimeError: workday HTTP 429 for equinor.wd3.myworkdayjobs.com/EQNR
-  Glanbia (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='careers.glanbia.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.glanbia.com', port=443) at 0x7f20dce62690>, 'Connection to careers.glanbia.com timed out. (connect timeout=30)'))
   KONE (workday): ERROR RuntimeError: workday HTTP 429 for kone.wd3.myworkdayjobs.com/Careers
   LVMH (html): ERROR Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.lvmh.com/join-us/our-job-offers?query=intern
 Call log:
@@ -31,6 +57,7 @@ Call log:
   - navigating to "https://www.mckinsey.com/careers/search-jobs?query=intern", waiting until "domcontentloaded"
 
   Merlin Entertainments (html): disabled 
+  Microsoft (eightfold): ERROR HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=&start=0&num=100
   Nokia (oracle): disabled 
   Philips (phenom): disabled 
   Visa (workday): ERROR RuntimeError: workday HTTP 429 for visa.wd5.myworkdayjobs.com/Visa
@@ -38,26 +65,15 @@ Call log:
   Amer Sports (workable) (workable): disabled 
   BasicNet (Kappa) (html): ERROR RuntimeError: HTTP 404 on https://www.basic.net/lavora-con-noi
   BSC Young Boys (html): ZERO (usually has jobs) 
-  CAA (workday): ERROR RuntimeError: workday HTTP 429 for caa.wd1.myworkdayjobs.com/Careers
-  City Football Group (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='careers.cityfootballgroup.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.cityfootballgroup.com', port=443) at 0x7f20ec781430>, 'Connection to careers.cityfootballgroup.com timed out. (conn
   European Football Clubs (EFC/ECA) (jobylon): ERROR RuntimeError: HTTP 404 on https://www.efcfootball.com/en/careers/current-opportunities
-  FAI (html): ERROR TimeoutError: browser call timed out
   FC Barcelona (html): disabled 
   FC Bayern München (successfactors): ERROR RuntimeError: HTTP 403
-  FIGC (html): ERROR TimeoutError: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "https://servizi.figc.it/FigcJobs/Jobs", waiting until "domcontentloaded"
-
   Formula 1 (html): ERROR RuntimeError: HTTP 403 on https://corp.formula1.com/careers/
-  IMG (incl. IMG Licensing) (workday): ERROR RuntimeError: workday HTTP 429 for wwecorp.wd5.myworkdayjobs.com/IMG
-  IOC (html): ERROR TimeoutError: browser call timed out
-  IRFU (successfactors): ERROR TimeoutError: browser call timed out
   Leinster Rugby (html): disabled 
   RCS Sport / RCS MediaGroup (html): ERROR RuntimeError: HTTP 404 on https://www.rcsmediagroup.it/lavora-con-noi/
   Real Madrid (html): disabled 
   Relevent Sports (html): ERROR RuntimeError: HTTP 404 on https://www.relevent.com/careers
   SPORTFIVE (html): ERROR RuntimeError: HTTP 403 on https://jobs.sportfive.com/
-  Technogym (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='careers.technogym.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.technogym.com', port=443) at 0x7f21005984a0>, 'Connection to careers.technogym.com timed out. (connect timeout=30)'))
   The Coca-Cola Company (workday): ERROR RuntimeError: workday HTTP 429 for coke.wd1.myworkdayjobs.com/coca-cola-careers
   TSG Hoffenheim (html): ERROR RuntimeError: HTTP 403 on https://www.tsg-hoffenheim.de/tsg/karriere/uebersicht
   Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
@@ -66,7 +82,6 @@ Call log:
   Banca Generali (html): ERROR RuntimeError: HTTP 403 on https://www.bancagenerali.com/careers/work-with-us
   BNP Paribas (Wealth Management, BNL, BGL) (html): ERROR RuntimeError: HTTP 403 on https://group.bnpparibas/en/careers/all-job-offers?q=wealth
   EFG International (html): ERROR RuntimeError: HTTP 403 on https://www.efginternational.com/careers.html
-  Intesa Sanpaolo (Private Banking, Fideuram) (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='jobs.intesasanpaolo.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.intesasanpaolo.com', port=443) at 0x7f20ecbfbcb0>, 'Connection to jobs.intesasanpaolo.com timed out. (connect timeout=30)'))
   Julius Baer (workday): ERROR RuntimeError: workday HTTP 429 for juliusbaer.wd3.myworkdayjobs.com/External
   Lombard Odier (workday): ERROR RuntimeError: workday HTTP 429 for lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers
   Rothschild & Co (workday): ERROR RuntimeError: workday HTTP 429 for rothschildandco.wd3.myworkdayjobs.com/Rothschildandco_Lateral
