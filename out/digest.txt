@@ -1,72 +1,62 @@
-Job Radar – 2026-12-23
+Job Radar – 2026-12-24
 
-NEW POSTINGS (14)
-[10] Bosch – Junior Sales Manager (w/m/div.) Life Safety | Stuttgart, BW, DE | EUR 45,000–55,000 / year (est.) | German, English
-    https://jobs.smartrecruiters.com/BoschGroup/744000168692768-junior-sales-manager-w-m-div-life-safety-
-[10] Bosch – Praktikum im Bereich Marketing und Kommunikation - Bosch Car Service | Karlsruhe, BW, DE | EUR 1,300–2,100 / month (est.) | German, English
-    https://jobs.smartrecruiters.com/BoschGroup/744000168536169-praktikum-im-bereich-marketing-und-kommunikation-bosch-car-service
-[9] Accenture – Junior Strategy Consultant Banking - Graduates (all genders) | Kronberg, Deutschland | Berlin, Deutschland | Dusseldorf, Deutschland | Hamburg, Deutschland | Munich, Deutschland | Stuttgart, Deutschland | EUR 50,000–62,000 / year (est.) | German (likely)
-    https://www.accenture.com/de-de/careers/jobdetails?id=R00316588_de&title=Junior+Strategy+Consultant+Banking+-+Graduates+%28all+genders%29
-[8] Bosch – Werkstudent im Bereich Marketing und Kommunikation (w/m/div.) | Karlsruhe, BW, DE | EUR 1,300–2,100 / month (est.) | German, English
-    https://jobs.smartrecruiters.com/BoschGroup/744000168684739-werkstudent-im-bereich-marketing-und-kommunikation-w-m-div-
-[8] Ferrero – Werkstudent Key Account Management (w/m/d) | Frankfurt am Main, DE | EUR 1,300–2,100 / month (est.) | German (likely)
-    https://www.ferrerocareers.com/int/en/jobs/werkstudent-key-account-management-wmd
-[8] L'Oréal – Graduate Management Trainee – Commercial (London) London, England, United Kingdom | London | GBP 32,000–55,000 / year (est.) | languages n/a
-    https://careers.loreal.com/en/job/london/graduate-management-trainee-commercial-london/3456/47998775488
-[8] L'Oréal – Graduate Management Trainee – Marketing (London) London, England, United Kingdom | London | GBP 32,000–55,000 / year (est.) | languages n/a
-    https://careers.loreal.com/en/job/london/graduate-management-trainee-marketing-london/3456/47998775552
-[6] Amplifon – Stage Social Media Content Creation & Interne Communicatie | Utrecht, Utrecht, Netherlands | €400 /year (posted) | Dutch (likely)
-    https://efuf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22335
-[6] Bosch – Praktikum im Projekt- & Prozessmanagement bei Bosch eBike Systems | Reutlingen, BW, DE | EUR 1,300–2,100 / month (est.) | German (likely)
-    https://jobs.smartrecruiters.com/BoschGroup/744000168699209-praktikum-im-projekt-prozessmanagement-bei-bosch-ebike-systems
-[6] Genius Sports – Junior Revenue Accountant | London, England, United Kingdom | London | GBP 28,000–38,000 / year (est.) | English (likely)
-    https://boards.greenhouse.io/geniussports/jobs/8241565003?gh_jid=8241565003
-[6] Kering – SAINT LAURENT Stage Digital Engagement Analyst H/F | Paris, France | EUR 700–1,600 / month (est.) | English (likely)
-    https://careers.kering.com/careers/job/563705893459310
-[6] Vontobel – Client Associate | Zurich, CH | CHF 75,000–90,000 / year (est.) | English (likely)
-    https://www.vontobel.com/en-ch/about-vontobel/careers/open-positions/9683-client-associate/
-[5] Raiffeisen Bank International – Student Job (f/m/x) - Non-Financial Risk Data & AI Automation (20-25 h/week) |  | EUR 2,619.73 /year (posted) | English
-    https://jobs.rbinternational.com/job/Wien-Student-Job-%28fmx%29-Non-Financial-Risk-Data-&-AI-Automation-%2820-25-hweek%29-Vien-1030/1380860657/
-[5] Schroders – Working Student: Sales (12 months, start asap) | Frankfurt am Main, Hessen, Germany | EUR 1,300–2,100 / month (est.) | German
-    https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2610
+NEW POSTINGS (15)
+[9] Accenture – Trainee Business Analyse (all genders) | Kronberg, Deutschland | Berlin, Deutschland | Dresden, Deutschland | Dusseldorf, Deutschland | Essen, Deutschland | Hamburg, Deutschland | Munich, Deutschland | Stuttgart, Deutschland | EUR 50,000–62,000 / year (est.) | German, English
+    https://www.accenture.com/de-de/careers/jobdetails?id=R00300718_de&title=Trainee+Business+Analyse+%28all+genders%29
+[9] Kering – DODO Direct Procurement Internship | Milano, Milano, Italy | EUR 800–1,200 / month (est.) | English, Italian
+    https://careers.kering.com/careers/job/563705893461775
+[9] Kering – DODO Digital Media Internship | Milano, Milano, Italy | EUR 800–1,200 / month (est.) | English, Italian
+    https://careers.kering.com/careers/job/563705893460792
+[8] Ferrero – International Graduate Program - Supply Planner | Alba, IT | €36.910 /year (posted) | English (likely)
+    https://www.ferrerocareers.com/int/en/jobs/international-graduate-program-supply-planner
+[8] Ferrero – International Graduate program - 3PO Copacking | Alba, IT | €36.910 /year (posted) | English (likely)
+    https://www.ferrerocareers.com/int/en/jobs/international-graduate-program-3po-copacking
+[8] Goldman Sachs – Asset & Wealth Management, PWM Operations, External Audit Management, Associate - Luxembourg | Luxembourg, Luxembourg | EUR 48,000–58,000 / year (est.) | German
+    https://higher.gs.com/roles/191958
+[8] Kering – DODO Supply Chain Internship | Milano, Milano, Italy | EUR 800–1,200 / month (est.) | English
+    https://careers.kering.com/careers/job/563705893461719
+[7] Kering – DODO Collection Merchandising Internship | Milano, Milano, Italy | EUR 800–1,200 / month (est.) | English
+    https://careers.kering.com/careers/job/563705893461010
+[6] Amplifon – Italy Communication Intern | Milano, Lombardia, Italy | 8€ /month (posted) | English (likely)
+    https://efuf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22353
+[6] Decathlon (France HQ) – Stage 6 mois (Bac +3/4/5) - Développer l'activité commerciale de mon sport (H/F) | Mérignac, Nouvelle-Aquitaine, France | EUR 700–1,600 / month (est.) | French (likely)
+    https://joinus.decathlon.fr/en/annonce/4749149-stage-6-mois-bac-345-developper-lactivite-commerciale-de-mon-sport-hf-33700-merignac
+[6] Kering – BOUCHERON - Stage EMEA Finance Analyst (F/H/X) | Paris, France | EUR 700–1,600 / month (est.) | French (likely)
+    https://careers.kering.com/careers/job/563705893461768
+[6] L'Oréal – VN - Internship Program 2027 Ho Chi Minh City, Ho Chi Minh, Vietnam | Ho Chi Minh City | EUR 800–1,500 / month (est.) | languages n/a
+    https://careers.loreal.com/en/job/ho-chi-minh-city/vn-internship-program-2027/3456/48028183552
+[6] Salomon – STAGE - Assistant(e) Marketing Snowboard (PLM) M/F/X | Annecy, FR | EUR 700–1,600 / month (est.) | French (likely)
+    https://jobs.smartrecruiters.com/Salomon/744000168739154-stage-assistant-e-marketing-snowboard-plm-m-f-x
+[5] Barilla – Supply Chain Internship - Operations Project Management |  | EUR 800–1,500 / month (est.) | English
+    https://jobs.barillagroup.com/job/Parma-Supply-Chain-Internship-Operations-Project-Management-Parm-Parma/1469061033/
+[4] Salomon – Shopper Marketing Assistant BENELUX (Part-Time) | NH Zeist, NL | EUR 38,000–48,000 / year (est.) | English, Dutch
+    https://jobs.smartrecruiters.com/Salomon/744000168778770-shopper-marketing-assistant-benelux-part-time-
 
-NEW 'MAYBE' POSTINGS (23)
-[8] Barclays (incl. Private Bank) – Private Bank International Financial Crime Risk Specialist - 9 month FTC | Geneva | CHF 2,500–4,000 / month (est.) | languages n/a
-    https://search.jobs.barclays/job/geneva/private-bank-international-financial-crime-risk-specialist-9-month-ftc/13015/104960924240
-[6] UBS – Client Advisor Retail, Biel / Bienne 80-100% | Schweiz - Mittelland | CHF 75,000–90,000 / year (est.) | German, English
-    https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5050&PageType=JobDetails&jobid=354955&frmSiteId=5012
-[6] UBS – Client Advisor Affluent Acacias | Suisse - Suisse romande | CHF 75,000–90,000 / year (est.) | English
-    https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5049&PageType=JobDetails&jobid=355075&frmSiteId=5012
-[6] UBS – Client Advisor Retail Horgen / Wädenswil, 80-100% | Schweiz - Zürich | CHF 75,000–90,000 / year (est.) | German (likely)
-    https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5050&PageType=JobDetails&jobid=355069&frmSiteId=5012
-[6] UBS – BANK-now - Kundenberater/in Privatkredit, Basel, 80-100% | Schweiz - Nordschweiz | CHF 75,000–90,000 / year (est.) | German, English
-    https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5050&PageType=JobDetails&jobid=354853&frmSiteId=5012
-[5] Coca-Cola Europacific Partners – Field Sales Representative, Cambridge | Cambridge, East Of England, United Kingdom | £30,221 /year (posted) | English (likely)
-    https://www.ccep.jobs/en/job/cambridge/field-sales-representative-cambridge/1299/47995511360
-[5] Coca-Cola Europacific Partners – Field Sales Representative, Preston | Blackburn, North West, United Kingdom | £30,221 /year (posted) | English (likely)
-    https://www.ccep.jobs/en/job/blackburn/field-sales-representative-preston/1299/47995510400
-[5] Coca-Cola Europacific Partners – Field Sales Representative, North Wales - Flintshire | Flintshire, Wales, United Kingdom | £30,221 /year (posted) | English (likely)
-    https://www.ccep.jobs/en/job/ffrith/field-sales-representative-north-wales-flintshire/1299/47995510336
-[5] Coca-Cola Europacific Partners – Field Sales Representative, Southampton | Southampton, South East England, United Kingdom | £30,221 /year (posted) | English (likely)
-    https://www.ccep.jobs/en/job/southampton/field-sales-representative-southampton/1299/47995510272
-[5] Coca-Cola Europacific Partners – Field Sales Representative, Houghton-Le-Spring | Sunderland, North East, United Kingdom | £30,221 /year (posted) | English (likely)
-    https://www.ccep.jobs/en/job/sunderland/field-sales-representative-houghton-le-spring/1299/47995510144
-[5] UBS – Client Account Manager - 6 months | Monaco | EUR 40,000–55,000 / year (est.) | English, Italian, French
-    https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354757
-[4] 1. FC Köln – Eventkoordinatorin für das Clubhaus des 1. FC Köln (m/w/d) | Köln | EUR 45,000–55,000 / year (est.) | German (likely)
-    https://effzeh.jobs.personio.de/job/2945479
-[4] 1. FC Köln – Operative Restaurant- und Veranstaltungskoordination im Clubhaus des 1. FC Köln (m/w/d) | Köln | EUR 45,000–55,000 / year (est.) | German (likely)
-    https://effzeh.jobs.personio.de/job/2945477
-[4] Accenture – Talent & Organization Analyst | Milano, Italia | Roma, Italia | 28.099,93€ /year (posted) | English
-    https://www.accenture.com/it-it/careers/jobdetails?id=R00383462_it&title=Talent+%26+Organization+Analyst
-[4] Accenture – Ecosystem Resale Enablement Analyst | Amsterdam, Netherlands | EUR 38,000–48,000 / year (est.) | English
-    https://www.accenture.com/nl-en/careers/jobdetails?id=R00381485_en&title=Ecosystem+Resale+Enablement+Analyst
+NEW 'MAYBE' POSTINGS (9)
+[6] DAZN – Sales Manager m/f/d | München, Germany, Germany - Munich | EUR 45,000–55,000 / year (est.) | German, English
+    https://careers.dazn.com/en/postings/03c2a0b1-f406-465c-b5d0-5867d6b59472
+[6] Red Bull – Business Development Manager | Munich, BY, DE | EUR 45,000–55,000 / year (est.) | German, English
+    https://jobs.smartrecruiters.com/RedBull/744000168862804-business-development-manager
+[5] Coca-Cola Europacific Partners – Field Sales Representative, Bournemouth | Bournemouth, South-West England, United Kingdom | £30,221 /year (posted) | English (likely)
+    https://www.ccep.jobs/en/job/bournemouth/field-sales-representative-bournemouth/1299/48024636288
+[5] PUMA – Junior Manager Product Testing Apparel | Herzogenaurach, Germany | EUR 45,000–55,000 / year (est.) | English
+    https://about.puma.com/en/jobs/junior-manager-product-testing-apparel-r44982
+[4] Citi – AVP, Wealth Relationship Manager - Calabasas | Calabasas | EUR 28,000–40,000 / year (est.) | languages n/a
+    https://jobs.citi.com/job/calabasas/avp-wealth-relationship-manager-calabasas/287/104986795488
+[4] Coca-Cola Europacific Partners – Intern, L&D | Sofia City, Sofia, Bulgaria | EUR 800–1,500 / month (est.) | English
+    https://www.ccep.jobs/en/job/sofia/intern-l-and-d/1299/48017274816
+[4] FDJ United (Kindred) – CRM Executive - FI & EE | London, United Kingdom | Gibraltar, Gibraltar | Sliema, Tas-Sliema, Malta | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://careers.fdjunited.com/en/job/london/crm-executive-fi-and-ee/3226/48045926400
+[3] Genius Sports – Accounts Payable Analyst | Sofia, Bulgaria | Sofia | EUR 28,000–40,000 / year (est.) | English (likely)
+    https://boards.greenhouse.io/geniussports/jobs/8242450003?gh_jid=8242450003
+[3] HEINEKEN – CDD - Commercial CHR F/H - Tours | France | EUR 36,000–45,000 / year (est.) | French (likely)
+    https://careers.theheinekencompany.com/job/heineken-france/france/cdd-commercial-chr-fh-tours
 
 CLOSING WITHIN 7 DAYS (1)
 [4] EDP – Project Development Associate | Edinburgh, United Kingdom | GBP 28,000–38,000 / year (est.) | English
     https://jobs.edp.com/job/Edinburgh-Project-Development-Associate/1466693033/  (deadline 2026-12-26)
 
-SOURCES WITH PROBLEMS (37)
+SOURCES WITH PROBLEMS (38)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
@@ -83,6 +73,7 @@ Call log:
   Merlin Entertainments (html): disabled 
   Nokia (oracle): disabled 
   Philips (phenom): disabled 
+  Roland Berger (html): ZERO (usually has jobs) 
   Visa (workday): ERROR RuntimeError: workday HTTP 429 for visa.wd5.myworkdayjobs.com/Visa
   Alpine F1 Team (html): ERROR RuntimeError: HTTP 403 on https://www.alpinecars.com/en/formula-1/careers/
   Amer Sports (workable) (workable): disabled 
@@ -92,14 +83,13 @@ Call log:
   European Football Clubs (EFC/ECA) (jobylon): ERROR RuntimeError: HTTP 404 on https://www.efcfootball.com/en/careers/current-opportunities
   FC Barcelona (html): disabled 
   FC Bayern München (successfactors): ERROR RuntimeError: HTTP 403
-  Formula 1 (html): ERROR RuntimeError: HTTP 403 on https://corp.formula1.com/careers/
+  IMG (incl. IMG Licensing) (workday): ERROR RuntimeError: workday HTTP 429 for wwecorp.wd5.myworkdayjobs.com/IMG
   Juventus (teamtailor): ZERO (usually has jobs) 
   Leinster Rugby (html): disabled 
   RCS Sport / RCS MediaGroup (html): ERROR RuntimeError: HTTP 404 on https://www.rcsmediagroup.it/lavora-con-noi/
   Real Madrid (html): disabled 
   Relevent Sports (html): ERROR RuntimeError: HTTP 404 on https://www.relevent.com/careers
   SPORTFIVE (html): ERROR RuntimeError: HTTP 403 on https://jobs.sportfive.com/
-  The Coca-Cola Company (workday): ERROR RuntimeError: workday HTTP 429 for coke.wd1.myworkdayjobs.com/coca-cola-careers
   TSG Hoffenheim (html): ERROR RuntimeError: HTTP 403 on https://www.tsg-hoffenheim.de/tsg/karriere/uebersicht
   Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
   WME Group (workday): ERROR RuntimeError: workday HTTP 429 for wmeimg.wd1.myworkdayjobs.com/WMEGRP
@@ -107,6 +97,7 @@ Call log:
   Banca Generali (html): ERROR RuntimeError: HTTP 403 on https://www.bancagenerali.com/careers/work-with-us
   BNP Paribas (Wealth Management, BNL, BGL) (html): ERROR RuntimeError: HTTP 403 on https://group.bnpparibas/en/careers/all-job-offers?q=wealth
   EFG International (html): ERROR RuntimeError: HTTP 403 on https://www.efginternational.com/careers.html
+  J.P. Morgan (incl. Private Bank) (oracle): ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
   Julius Baer (workday): ERROR RuntimeError: workday HTTP 429 for juliusbaer.wd3.myworkdayjobs.com/External
   Lombard Odier (workday): ERROR RuntimeError: workday HTTP 429 for lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers
   Rothschild & Co (workday): ERROR RuntimeError: workday HTTP 429 for rothschildandco.wd3.myworkdayjobs.com/Rothschildandco_Lateral
