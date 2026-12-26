@@ -1,35 +1,29 @@
-Job Radar – 2026-12-25
+Job Radar – 2026-12-26
 
 NEW POSTINGS (0)
   none today
 
-NEW 'MAYBE' POSTINGS (2)
-[4] Coca-Cola Europacific Partners – Insights Manager | Uxbridge , CCEP Site Locations, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
-    https://www.ccep.jobs/en/job/uxbridge/insights-manager/1299/48051530112
-[4] Flutter (Paddy Power, Betfair) – SALES REPRESENTATIVE - CASABLANCA |  | EUR 28,000–40,000 / year (est.) | languages n/a
-    https://careers.flutterinternational.com/jobs/jr143411/sales-representative-casablanca/
+NEW 'MAYBE' POSTINGS (1)
+[3] EDP – Product & Portfolio Development Analyst | Lisboa, PT | EUR 18,000–24,000 / year (est.) | English (likely)
+    https://jobs.edp.com/job/Lisboa-Product-&-Portfolio-Development-Analyst/1468745233/
 
-CLOSING WITHIN 7 DAYS (0)
-  none
+CLOSING WITHIN 7 DAYS (1)
+[4] EDP – Project Development Associate | Edinburgh, United Kingdom | GBP 28,000–38,000 / year (est.) | English
+    https://jobs.edp.com/job/Edinburgh-Project-Development-Associate/1466693033/  (deadline 2026-12-26)
 
-SOURCES WITH PROBLEMS (48)
+SOURCES WITH PROBLEMS (40)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
-  Barilla (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='jobs.barillagroup.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.barillagroup.com', port=443) at 0x7f1bd4756270>, 'Connection to jobs.barillagroup.com timed out. (connect timeout=30)'))
-  EDP (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='jobs.edp.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.edp.com', port=443) at 0x7f1bc4d5f9b0>, 'Connection to jobs.edp.com timed out. (connect timeout=30)'))
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
   Equinor (workday): ERROR RuntimeError: workday HTTP 429 for equinor.wd3.myworkdayjobs.com/EQNR
-  Glanbia (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='careers.glanbia.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.glanbia.com', port=443) at 0x7f1bd4a0d490>, 'Connection to careers.glanbia.com timed out. (connect timeout=30)'))
   KONE (workday): ERROR RuntimeError: workday HTTP 429 for kone.wd3.myworkdayjobs.com/Careers
-  LVMH (html): ERROR Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.lvmh.com/join-us/our-job-offers?query=intern
-Call log:
-  - navigating to "https://www.lvmh.com/join-us/our-job-offers?query=intern", waiting until "domcontentloaded"
-
+  LVMH (html): ERROR RuntimeError: HTTP 403 on https://www.lvmh.com/join-us/our-job-offers?query=intern
   McKinsey & Company (html): ERROR Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mckinsey.com/careers/search-jobs?query=intern
 Call log:
   - navigating to "https://www.mckinsey.com/careers/search-jobs?query=intern", waiting until "domcontentloaded"
 
   Merlin Entertainments (html): disabled 
+  Microsoft (eightfold): ERROR HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=&start=0&num=100
   Nokia (oracle): disabled 
   Philips (phenom): disabled 
   Roland Berger (html): ZERO (usually has jobs) 
@@ -39,34 +33,25 @@ Call log:
   BasicNet (Kappa) (html): ERROR RuntimeError: HTTP 404 on https://www.basic.net/lavora-con-noi
   BSC Young Boys (html): ZERO (usually has jobs) 
   CAA (workday): ERROR RuntimeError: workday HTTP 429 for caa.wd1.myworkdayjobs.com/Careers
-  City Football Group (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='careers.cityfootballgroup.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.cityfootballgroup.com', port=443) at 0x7f1be4468410>, 'Connection to careers.cityfootballgroup.com timed out. (conn
   European Football Clubs (EFC/ECA) (jobylon): ERROR RuntimeError: HTTP 404 on https://www.efcfootball.com/en/careers/current-opportunities
-  FAI (html): ERROR TimeoutError: browser call timed out
   FC Barcelona (html): disabled 
   FC Bayern München (successfactors): ERROR RuntimeError: HTTP 403
-  FIGC (html): ERROR TimeoutError: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "https://servizi.figc.it/FigcJobs/Jobs", waiting until "domcontentloaded"
-
   Formula 1 (html): ERROR RuntimeError: HTTP 403 on https://corp.formula1.com/careers/
-  IOC (html): ERROR TimeoutError: browser call timed out
-  IRFU (successfactors): ERROR TimeoutError: browser call timed out
+  IMG (incl. IMG Licensing) (workday): ERROR RuntimeError: workday HTTP 429 for wwecorp.wd5.myworkdayjobs.com/IMG
   Juventus (teamtailor): ZERO (usually has jobs) 
   Leinster Rugby (html): disabled 
   RCS Sport / RCS MediaGroup (html): ERROR RuntimeError: HTTP 404 on https://www.rcsmediagroup.it/lavora-con-noi/
   Real Madrid (html): disabled 
   Relevent Sports (html): ERROR RuntimeError: HTTP 404 on https://www.relevent.com/careers
   SPORTFIVE (html): ERROR RuntimeError: HTTP 403 on https://jobs.sportfive.com/
-  Technogym (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='careers.technogym.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.technogym.com', port=443) at 0x7f1bd4603b60>, 'Connection to careers.technogym.com timed out. (connect timeout=30)'))
-  The Coca-Cola Company (workday): ERROR RuntimeError: workday HTTP 429 for coke.wd1.myworkdayjobs.com/coca-cola-careers
+  UEFA (jobylon): ERROR RuntimeError: HTTP 403 on https://www.uefa.com/about/jobs/
   Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
   WME Group (workday): ERROR RuntimeError: workday HTTP 429 for wmeimg.wd1.myworkdayjobs.com/WMEGRP
   WTA (html): disabled 
-  Banca Generali (html): ERROR RuntimeError: HTTP 403 on https://www.bancagenerali.com/careers/work-with-us
   BNP Paribas (Wealth Management, BNL, BGL) (html): ERROR RuntimeError: HTTP 403 on https://group.bnpparibas/en/careers/all-job-offers?q=wealth
   EFG International (html): ERROR RuntimeError: HTTP 403 on https://www.efginternational.com/careers.html
-  Intesa Sanpaolo (Private Banking, Fideuram) (successfactors): ERROR ConnectTimeout: HTTPSConnectionPool(host='jobs.intesasanpaolo.com', port=443): Max retries exceeded with url: /search/?q=&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.intesasanpaolo.com', port=443) at 0x7f1bd423d0a0>, 'Connection to jobs.intesasanpaolo.com timed out. (connect timeout=30)'))
   J.P. Morgan (incl. Private Bank) (oracle): ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
   Julius Baer (workday): ERROR RuntimeError: workday HTTP 429 for juliusbaer.wd3.myworkdayjobs.com/External
   Lombard Odier (workday): ERROR RuntimeError: workday HTTP 429 for lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers
+  Mediobanca (incl. Private Banking) (html): ERROR RuntimeError: HTTP 403 on https://www.mediobanca.com/it/lavora-con-noi/posizioni-aperte.html
   Rothschild & Co (workday): ERROR RuntimeError: workday HTTP 429 for rothschildandco.wd3.myworkdayjobs.com/Rothschildandco_Lateral
