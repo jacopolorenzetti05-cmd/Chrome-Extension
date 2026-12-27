@@ -1,23 +1,33 @@
-Job Radar – 2026-12-26
+Job Radar – 2026-12-27
 
-NEW POSTINGS (0)
-  none today
+NEW POSTINGS (4)
+[8] WME Group – Intern, IMG Licensing (Gaming & Entertainment) | London - City Road | GBP 2,000–3,500 / month (est.) | languages n/a
+    https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/London---City-Road/Intern--IMG-Licensing--Gaming---Entertainment-_JR29099-4
+[8] WME Group – Intern, IMG Licensing (Location-Based Entertainment) | London - City Road | GBP 2,000–3,500 / month (est.) | languages n/a
+    https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/London---City-Road/Intern--IMG-Licensing--Location-Based-Entertainment-_JR29098-3
+[8] WME Group – Intern, IMG Licensing (Corporate Brands) | London - City Road | GBP 2,000–3,500 / month (est.) | languages n/a
+    https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/London---City-Road/Intern--IMG-Licensing--Corporate-Brands-_JR29097-3
+[8] WME Group – Intern, Brand Partnerships | London - New Oxford Street | GBP 2,000–3,500 / month (est.) | languages n/a
+    https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/London---New-Oxford-Street/Intern--Brand-Partnerships_JR29124-1
 
-NEW 'MAYBE' POSTINGS (1)
-[3] EDP – Product & Portfolio Development Analyst | Lisboa, PT | EUR 18,000–24,000 / year (est.) | English (likely)
-    https://jobs.edp.com/job/Lisboa-Product-&-Portfolio-Development-Analyst/1468745233/
+CLOSING WITHIN 7 DAYS (3)
+[6] DFB – Referent*in Interne Kommunikation | Frankfurt am Main | EUR 1,300–2,100 / month (est.) | German (likely)
+    https://dfb.jobs.personio.de/job/2871575  (deadline 2027-01-03)
+[5] Manchester United – Licensing Manager | Manchester, Manchester, Manchester & London | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://careers.manutd.com/en/postings/59f53285-8408-4fd9-8292-c7b10b4e4d28  (deadline 2027-01-03)
+[4] Liverpool FC – Programme Coordinator (Employability) | Anfield Sports & Community Centre, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://jobsearch.liverpoolfc.com/jobs/job/Programme-Coordinator-Employability/1693  (deadline 2027-01-03)
 
-CLOSING WITHIN 7 DAYS (1)
-[4] EDP – Project Development Associate | Edinburgh, United Kingdom | GBP 28,000–38,000 / year (est.) | English
-    https://jobs.edp.com/job/Edinburgh-Project-Development-Associate/1466693033/  (deadline 2026-12-26)
-
-SOURCES WITH PROBLEMS (40)
+SOURCES WITH PROBLEMS (39)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
   Equinor (workday): ERROR RuntimeError: workday HTTP 429 for equinor.wd3.myworkdayjobs.com/EQNR
   KONE (workday): ERROR RuntimeError: workday HTTP 429 for kone.wd3.myworkdayjobs.com/Careers
-  LVMH (html): ERROR RuntimeError: HTTP 403 on https://www.lvmh.com/join-us/our-job-offers?query=intern
+  LVMH (html): ERROR Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.lvmh.com/join-us/our-job-offers?query=intern
+Call log:
+  - navigating to "https://www.lvmh.com/join-us/our-job-offers?query=intern", waiting until "domcontentloaded"
+
   McKinsey & Company (html): ERROR Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mckinsey.com/careers/search-jobs?query=intern
 Call log:
   - navigating to "https://www.mckinsey.com/careers/search-jobs?query=intern", waiting until "domcontentloaded"
@@ -44,14 +54,13 @@ Call log:
   Real Madrid (html): disabled 
   Relevent Sports (html): ERROR RuntimeError: HTTP 404 on https://www.relevent.com/careers
   SPORTFIVE (html): ERROR RuntimeError: HTTP 403 on https://jobs.sportfive.com/
-  UEFA (jobylon): ERROR RuntimeError: HTTP 403 on https://www.uefa.com/about/jobs/
+  The Coca-Cola Company (workday): ERROR RuntimeError: workday HTTP 429 for coke.wd1.myworkdayjobs.com/coca-cola-careers
+  TSG Hoffenheim (html): ERROR RuntimeError: HTTP 403 on https://www.tsg-hoffenheim.de/tsg/karriere/uebersicht
   Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
-  WME Group (workday): ERROR RuntimeError: workday HTTP 429 for wmeimg.wd1.myworkdayjobs.com/WMEGRP
   WTA (html): disabled 
+  Banca Generali (html): ERROR RuntimeError: HTTP 403 on https://www.bancagenerali.com/careers/work-with-us
   BNP Paribas (Wealth Management, BNL, BGL) (html): ERROR RuntimeError: HTTP 403 on https://group.bnpparibas/en/careers/all-job-offers?q=wealth
   EFG International (html): ERROR RuntimeError: HTTP 403 on https://www.efginternational.com/careers.html
-  J.P. Morgan (incl. Private Bank) (oracle): ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
   Julius Baer (workday): ERROR RuntimeError: workday HTTP 429 for juliusbaer.wd3.myworkdayjobs.com/External
   Lombard Odier (workday): ERROR RuntimeError: workday HTTP 429 for lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers
-  Mediobanca (incl. Private Banking) (html): ERROR RuntimeError: HTTP 403 on https://www.mediobanca.com/it/lavora-con-noi/posizioni-aperte.html
   Rothschild & Co (workday): ERROR RuntimeError: workday HTTP 429 for rothschildandco.wd3.myworkdayjobs.com/Rothschildandco_Lateral
