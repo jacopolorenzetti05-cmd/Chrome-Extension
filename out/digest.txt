@@ -1,24 +1,42 @@
-Job Radar – 2026-12-27
+Job Radar – 2026-12-28
 
 NEW POSTINGS (4)
-[8] WME Group – Intern, IMG Licensing (Gaming & Entertainment) | London - City Road | GBP 2,000–3,500 / month (est.) | languages n/a
-    https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/London---City-Road/Intern--IMG-Licensing--Gaming---Entertainment-_JR29099-4
-[8] WME Group – Intern, IMG Licensing (Location-Based Entertainment) | London - City Road | GBP 2,000–3,500 / month (est.) | languages n/a
-    https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/London---City-Road/Intern--IMG-Licensing--Location-Based-Entertainment-_JR29098-3
-[8] WME Group – Intern, IMG Licensing (Corporate Brands) | London - City Road | GBP 2,000–3,500 / month (est.) | languages n/a
-    https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/London---City-Road/Intern--IMG-Licensing--Corporate-Brands-_JR29097-3
-[8] WME Group – Intern, Brand Partnerships | London - New Oxford Street | GBP 2,000–3,500 / month (est.) | languages n/a
-    https://wmeimg.wd1.myworkdayjobs.com/en-US/WMEGRP/job/London---New-Oxford-Street/Intern--Brand-Partnerships_JR29124-1
+[6] Kering – SAINT LAURENT Stage Assistant Merchandising Planning Outlet H/F | Paris, France | EUR 700–1,600 / month (est.) | English (likely)
+    https://careers.kering.com/careers/job/563705893468665
+[6] L'Oréal – STAGE DE 3 MOIS - À partir de janvier 2027 – Stagiaire Key Account Manager – Bac +3 - 1 300 €/mois Paris, Île-de-France Region, France | Paris | EUR 700–1,600 / month (est.) | languages n/a
+    https://careers.loreal.com/en/job/paris/stage-de-3-mois-a-partir-de-janvier-2027-stagiaire-key-account-manager-bac-3-1-300-mois/3456/48028183488
+[5] L'Oréal – STAGE 6 MOIS – A partir de Février 2027 - Data Analyst – Recherche & Innovation - BAC +3 Saint-Ouen, Île-de-France Region, France | Saint Ouen | EUR 800–1,500 / month (est.) | languages n/a
+    https://careers.loreal.com/en/job/saint-ouen/stage-6-mois-a-partir-de-fevrier-2027-data-analyst-recherche-and-innovation-bac-3/3456/47990070272
+[3] Red Bull – On Premise Marketing Project Specialist - Temporary | Madrid, MD, ES | EUR 25,000–33,000 / year (est.) | English, Spanish
+    https://jobs.smartrecruiters.com/RedBull/744000169106869-on-premise-marketing-project-specialist-temporary
 
-CLOSING WITHIN 7 DAYS (3)
+NEW 'MAYBE' POSTINGS (5)
+[6] Under Armour – Sales Keyholder | Wustermark, DE, 14641 | €2,687.00 - €3,016.00 /month (posted) | English (likely)
+    https://careers.underarmour.com/job/Wustermark-Sales-Keyholder-14641/1461317500/
+[5] adidas – Sales Consultant Parttime 20H Leidschendam | Rotterdam, Netherlands | EUR 38,000–48,000 / year (est.) | English
+    https://jobs.adidas-group.com/job/Rotterdam-Sales-Consultant-Parttime-20H-Leidschendam-ZH/1370644933/
+[5] adidas – Sales Consultant (Part time, 24 Hours) Eindhoven | Eindhoven, Netherlands | EUR 38,000–48,000 / year (est.) | English
+    https://jobs.adidas-group.com/job/Eindhoven-Sales-Consultant-%28Part-time%2C-24-Hours%29-Eindhoven-NB/1469441333/
+[5] adidas – Sales Consultant (Part time, 16 Hours) Eindhoven | Eindhoven, Netherlands | EUR 38,000–48,000 / year (est.) | English
+    https://jobs.adidas-group.com/job/Eindhoven-Sales-Consultant-%28Part-time%2C-16-Hours%29-Eindhoven-NB/1469441833/
+[4] UBS – Client Advisor, WM APAC Switzerland, China Team in Zurich | Switzerland - Zürich | CHF 75,000–90,000 / year (est.) | Mandarin
+    https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355915
+
+CLOSING WITHIN 7 DAYS (6)
 [6] DFB – Referent*in Interne Kommunikation | Frankfurt am Main | EUR 1,300–2,100 / month (est.) | German (likely)
     https://dfb.jobs.personio.de/job/2871575  (deadline 2027-01-03)
+[6] Formula E – In-Market Sales Manager - Germany | Germany, Germany | EUR 45,000–55,000 / year (est.) | German, English
+    https://careers.fiaformulae.com/jobs/8163739-in-market-sales-manager-germany  (deadline 2027-01-04)
 [5] Manchester United – Licensing Manager | Manchester, Manchester, Manchester & London | GBP 28,000–38,000 / year (est.) | English (likely)
     https://careers.manutd.com/en/postings/59f53285-8408-4fd9-8292-c7b10b4e4d28  (deadline 2027-01-03)
 [4] Liverpool FC – Programme Coordinator (Employability) | Anfield Sports & Community Centre, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
     https://jobsearch.liverpoolfc.com/jobs/job/Programme-Coordinator-Employability/1693  (deadline 2027-01-03)
+[4] Red Bull Racing – HRIS Business Systems Manager | Milton Keynes, Buckinghamshire, United Kingdom | GBP 28,000–38,000 / year (est.) | English (likely)
+    https://iagtme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/10390  (deadline 2027-01-04)
+[3] EDP – Product & Portfolio Development Analyst | Lisboa, PT | EUR 18,000–24,000 / year (est.) | English (likely)
+    https://jobs.edp.com/job/Lisboa-Product-&-Portfolio-Development-Analyst/1468745233/  (deadline 2027-01-04)
 
-SOURCES WITH PROBLEMS (39)
+SOURCES WITH PROBLEMS (40)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
@@ -33,7 +51,6 @@ Call log:
   - navigating to "https://www.mckinsey.com/careers/search-jobs?query=intern", waiting until "domcontentloaded"
 
   Merlin Entertainments (html): disabled 
-  Microsoft (eightfold): ERROR HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=&start=0&num=100
   Nokia (oracle): disabled 
   Philips (phenom): disabled 
   Roland Berger (html): ZERO (usually has jobs) 
@@ -50,6 +67,7 @@ Call log:
   IMG (incl. IMG Licensing) (workday): ERROR RuntimeError: workday HTTP 429 for wwecorp.wd5.myworkdayjobs.com/IMG
   Juventus (teamtailor): ZERO (usually has jobs) 
   Leinster Rugby (html): disabled 
+  Newcastle United (html): ZERO (usually has jobs) 
   RCS Sport / RCS MediaGroup (html): ERROR RuntimeError: HTTP 404 on https://www.rcsmediagroup.it/lavora-con-noi/
   Real Madrid (html): disabled 
   Relevent Sports (html): ERROR RuntimeError: HTTP 404 on https://www.relevent.com/careers
@@ -57,6 +75,7 @@ Call log:
   The Coca-Cola Company (workday): ERROR RuntimeError: workday HTTP 429 for coke.wd1.myworkdayjobs.com/coca-cola-careers
   TSG Hoffenheim (html): ERROR RuntimeError: HTTP 403 on https://www.tsg-hoffenheim.de/tsg/karriere/uebersicht
   Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
+  WME Group (workday): ERROR RuntimeError: workday HTTP 429 for wmeimg.wd1.myworkdayjobs.com/WMEGRP
   WTA (html): disabled 
   Banca Generali (html): ERROR RuntimeError: HTTP 403 on https://www.bancagenerali.com/careers/work-with-us
   BNP Paribas (Wealth Management, BNL, BGL) (html): ERROR RuntimeError: HTTP 403 on https://group.bnpparibas/en/careers/all-job-offers?q=wealth
