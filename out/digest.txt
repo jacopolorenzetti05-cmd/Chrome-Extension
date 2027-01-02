@@ -1,12 +1,7 @@
-Job Radar – 2027-01-01
+Job Radar – 2027-01-02
 
-NEW POSTINGS (1)
-[5] adidas – Assistant Manager Ecom Outlet Merchandising ( m/f/d)- Market Europe | Herzogenaurach, Germany | EUR 45,000–55,000 / year (est.) | English
-    https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Manager-Ecom-Outlet-Merchandising-%28-mfd%29-Market-Europe-BY/1466477733/
-
-NEW 'MAYBE' POSTINGS (1)
-[3] Coca-Cola HBC – Plant Efficiency Analyst |  | EUR 28,000–40,000 / year (est.) | English
-    https://careers.coca-colahellenic.com/en_US/careers/ProjectDetail/Plant-Efficiency-Analyst/28556
+NEW POSTINGS (0)
+  none today
 
 CLOSING WITHIN 7 DAYS (15)
 [6] DFB – Referent*in Interne Kommunikation | Frankfurt am Main | EUR 1,300–2,100 / month (est.) | German (likely)
@@ -40,7 +35,7 @@ CLOSING WITHIN 7 DAYS (15)
 [3] EDP – Product & Portfolio Development Analyst | Lisboa, PT | EUR 18,000–24,000 / year (est.) | English (likely)
     https://jobs.edp.com/job/Lisboa-Product-&-Portfolio-Development-Analyst/1468745233/  (deadline 2027-01-04)
 
-SOURCES WITH PROBLEMS (39)
+SOURCES WITH PROBLEMS (36)
   Airbus (workday): ERROR RuntimeError: workday HTTP 429 for ag.wd3.myworkdayjobs.com/Airbus
   EF Education First (oracle): disabled 
   Electrolux Group (phenom): disabled 
@@ -55,14 +50,13 @@ Call log:
   - navigating to "https://www.mckinsey.com/careers/search-jobs?query=intern", waiting until "domcontentloaded"
 
   Merlin Entertainments (html): disabled 
-  Microsoft (eightfold): ERROR HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=&start=0&num=100
   Nokia (oracle): disabled 
   Philips (phenom): disabled 
   Roland Berger (html): ZERO (usually has jobs) 
   Visa (workday): ERROR RuntimeError: workday HTTP 429 for visa.wd5.myworkdayjobs.com/Visa
   Alpine F1 Team (html): ERROR RuntimeError: HTTP 403 on https://www.alpinecars.com/en/formula-1/careers/
   Amer Sports (workable) (workable): disabled 
-  BasicNet (Kappa) (html): ERROR RuntimeError: HTTP 404 on https://www.basic.net/lavora-con-noi
+  BasicNet (Kappa) (html): ERROR RuntimeError: HTTP 403 on https://www.basic.net/lavora-con-noi
   CAA (workday): ERROR RuntimeError: workday HTTP 429 for caa.wd1.myworkdayjobs.com/Careers
   European Football Clubs (EFC/ECA) (jobylon): ERROR RuntimeError: HTTP 404 on https://www.efcfootball.com/en/careers/current-opportunities
   FC Barcelona (html): disabled 
@@ -75,12 +69,10 @@ Call log:
   Relevent Sports (html): ERROR RuntimeError: HTTP 404 on https://www.relevent.com/careers
   SPORTFIVE (html): ERROR RuntimeError: HTTP 403 on https://jobs.sportfive.com/
   The Coca-Cola Company (workday): ERROR RuntimeError: workday HTTP 429 for coke.wd1.myworkdayjobs.com/coca-cola-careers
-  TSG Hoffenheim (html): ERROR RuntimeError: HTTP 403 on https://www.tsg-hoffenheim.de/tsg/karriere/uebersicht
   UEFA (jobylon): ZERO (usually has jobs) 
   Wasserman (workday): ERROR RuntimeError: workday HTTP 429 for teamwass.wd5.myworkdayjobs.com/wassermancareers
   WME Group (workday): ERROR RuntimeError: workday HTTP 429 for wmeimg.wd1.myworkdayjobs.com/WMEGRP
   WTA (html): disabled 
-  Banca Generali (html): ERROR RuntimeError: HTTP 403 on https://www.bancagenerali.com/careers/work-with-us
   BNP Paribas (Wealth Management, BNL, BGL) (html): ERROR RuntimeError: HTTP 403 on https://group.bnpparibas/en/careers/all-job-offers?q=wealth
   EFG International (html): ERROR RuntimeError: HTTP 403 on https://www.efginternational.com/careers.html
   Julius Baer (workday): ERROR RuntimeError: workday HTTP 429 for juliusbaer.wd3.myworkdayjobs.com/External
